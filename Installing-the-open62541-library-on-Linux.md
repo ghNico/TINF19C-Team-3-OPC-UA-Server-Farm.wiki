@@ -17,5 +17,4 @@ Run following commands in terminal
 * `cd build`
 * `cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo -UA_ENABLE_DISCOVERY_MULTICAST=ON -UA_ENABLE_ENCRYPTION=ON -UA_NAMESPACE_ZERO=FULL -UA_ENABLE_SUBSCRIPTIONS=ON ..`
 * `make`
-
-*`sudo make install`
+* `sudo make install`
