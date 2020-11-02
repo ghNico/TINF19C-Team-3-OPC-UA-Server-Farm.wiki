@@ -1,15 +1,18 @@
-# Debian based Distributions (Debian/Ubuntu)
+Install following dependencies on your system
 
-Open terminal and run following commands
+* git
+* build-essential
+* gcc
+* pkg-config
+* cmake
+* python
+* python-six
+* libmbedtls-dev
 
-* `sudo add-apt-repository ppa:open62541-team/ppa`
-* `sudo apt-get update`
-* `sudo apt-get install libopen62541-1-dev`
-
-# Arch based Distributions (Arch/Manjaro)
-
-Open terminal and run following commands
-
-* `git clone https://aur.archlinux.org/open62541.git`
-* `cd open62541/`
-* `makepkg -si`
+Run following commands in terminal
+* `git clone https://github.com/open62541/open62541.git`
+* `cd open62541`
+* `mkdir build`
+* `cd build`
+* `cmake ..`
+* `ccmake ..`
