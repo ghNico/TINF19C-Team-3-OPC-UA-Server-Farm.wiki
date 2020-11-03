@@ -1,3 +1,9 @@
+# Debian/Ubuntu
+
+* `sudo add-apt-repository ppa:open62541-team/ppa`
+* `sudo apt-get update`
+* `sudo apt-get install libopen62541-1-dev`
+
 Install following dependencies on your system
 
 * git
