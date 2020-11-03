@@ -4,6 +4,7 @@
 * `sudo apt-get update`
 * `sudo apt-get install libopen62541-1-dev`
 
+# Compile from sources
 Install following dependencies on your system
 
 * git
