@@ -39,12 +39,12 @@ The server farm must be able to run on both Linux and Windows. There are some fe
 The system is based on the open62541 stack, which is an open source implementation of OPC UA. 	
 ## 3.1. Architectural Model
 As mentioned earlier, the software is split into 2 parts: The logic component, which is responsible for the config import and server hosting and the view component, where all user interaction will take place.
-![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/TEMP%20Daten/Architecture%20Model.png)
+![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Architecture%20Specification/Architecture%20Model.png)
 The view is needed to show the user all the important information. That can for instance be errors or important events from the system. It also deals with the users input and uses it to pass along data to the underlying logic component.
 This is where the configuration files get parsed and the servers are set up corresponding to the analysed config. These functions can be called by the view when special events trigger, such as pressing a start button.
 
 # 4. Systemdesign
-![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/TEMP%20Daten/System%20Design.png)
+![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Architecture%20Specification/System%20Design.png)
 The main part of the OPC UA server farm is the core library which can configure and host server instances according to a specified CAEX 3.0 configuration file. 
 At first, the user has to select a configuration and confirm the startup of a new server in the user interface. The UI will pass on the files path to the CAEX parser. Here, the file will be checked for syntax errors and is tried to be interpreted. In case of success, the extracted settings are passed to the server hosting component.
 With the help of the open62541 stack, servers are set up using the settings from the parser. The server will run locally and is accessible under one IP address. To host multiple servers, different ports need to be used.
@@ -53,15 +53,15 @@ All important information such as unexpected errors, but also successful operati
 	
 # 5. Subsystemspecification	
 ## 5.1. <MOD.001>: Core Library	
-![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/TEMP%20Daten/Core%20Library.PNG)
+![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Architecture%20Specification/Core%20Library.PNG)
 ## 5.2. <SUBMOD.001.001>: Parser	
-![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/TEMP%20Daten/CAEX%203.0%20Parser.PNG)
+![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Architecture%20Specification/CAEX%203.0%20Parser.PNG)
 ## 5.3. <SUBMOD.001.002>: Server Host	
-![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/TEMP%20Daten/Server%20Host.PNG)
+![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Architecture%20Specification/Server%20Host.PNG)
 ## 5.4. <MOD.002>: User Interface
-![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/TEMP%20Daten/User%20Interface.PNG)	
+![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Architecture%20Specification/User%20Interface.PNG)	
 ## 5.5. <MOD.003>: Logger	
-![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/TEMP%20Daten/Logging.PNG)
+![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Architecture%20Specification/Logging.PNG)
 # 6. Technical Concepts	
 ## 6.1. Persistence	
 Servers can be created using the CAEX config files. They must be stored on the user’s local drive in order to be imported by the program. 
