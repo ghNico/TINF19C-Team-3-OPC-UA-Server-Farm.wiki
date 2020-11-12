@@ -11,12 +11,16 @@ This OPC UA server backend will be implemented via open62541-Stack. It is an ope
 
 
 The server farm will be running via one system. That means that all server profiles will be simulated via one device. And this server farm will be tested via the already mentioned test client. 
-	
+![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/Product%20Environment.PNG)	
 ## 1.2.	Use Cases	
 The software will implement an OPC UA Server farm, which runs on one device. The virtual OPC UA Servers will be parameterizable with the Server profiles. Each virtual Server will be able to be tested via OPC UA Client UA-Expert from the user.
+![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/Usecase.PNG)
 ### 1.2.1.	<UC.001> Set server profiles	
+![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/set%20server%20profiles.PNG)
 ### 1.2.2.	<UC.001> Starting server farm	
-### 1.2.3.	<UC.001> Testing OPC UA Client(s)	
+![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/starting%20server%20farm.PNG)
+### 1.2.3.	<UC.001> Testing OPC UA Client(s)
+![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/testing.PNG)
 # 2.	Product Requirements
 The following functionalities shall be supported by the system.	
 ## 2.1.	/LF10/Encoding	
