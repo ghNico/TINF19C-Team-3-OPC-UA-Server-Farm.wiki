@@ -23,10 +23,11 @@ The software will implement an OPC UA Server farm, which runs on one device. The
 ![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/testing.PNG)
 # 2.	Product Requirements
 The following functionalities shall be supported by the system.	
-## 2.1.	/LF10/Encoding	
-The program shall be able to encode in UA-TCP OPC UA Binary
-## 2.2.	/LF20/Encryption
-The system should be able to encrypt in Basic128RSA15, Basic256, Basic256SHA256 or none.	
+## 2.1.	/LF10/Command Line Inteface
+The User can interact with the tool via Command Line for ease of use and automatability.
+The User can specify a configuration file and a port or default settings will be used.
+## 2.2.	/LF20/File validation
+The specified configuration file is checked for 
 ## 2.3.	/LF30/Authentication	
 The application should be able to be used anonymous or with a login (username and pass-word).
 # 3.	Product Data	
