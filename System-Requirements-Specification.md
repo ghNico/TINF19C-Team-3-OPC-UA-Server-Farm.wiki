@@ -27,9 +27,16 @@ The following functionalities shall be supported by the system.
 The User can interact with the tool via Command Line for ease of use and automatability.
 The User can specify a configuration file and a port or default settings will be used.
 ## 2.2.	/LF20/File validation
-The specified configuration file is checked for 
-## 2.3.	/LF30/Authentication	
-The application should be able to be used anonymous or with a login (username and pass-word).
+The specified configuration file is checked for validity.
+If errors occur they will be logged.
+## 2.3.	/LF30/Server configuration
+The Server shall be configured according to the specified configuration file and port.
+## 2.4.	/LF40/Server startup
+The server starts after the configuration finished successfully.
+## 2.5.	/LF50/Server shutdown
+The server stopps after external interupt.
+## 2.6. /LF60/Logging
+Errors and Events shall be logged to the comman line or a logfile.
 # 3.	Product Data	
 ## 3.1	/LD10/Configuration File in CAEX 3.0	
 The system, respectively the multiple virtual servers shall be able to be configured via an AutomationML-configuration file in CAEX 3.0
