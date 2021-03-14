@@ -119,16 +119,40 @@ All important information such as unexpected errors, but also successful operati
 | **System requirements covered:** | /NF40/ |
 | **Service:** | Host an OPC UA server farm |
 | **Interfaces:** | Function to run a server with settings according to given configuration file |
-| **External Data:** | Configuration file |c
+| **External Data:** | Configuration file |
 | **Storage location:** |  |
 ## <a name="5.2"></a>5.2. <SUBMOD.001.001>: Parser	
-![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Architecture%20Specification/CAEX%203.0%20Parser.PNG)
+| **<SUBMOD.001.001>** | CAEX 3.0 Parser |
+| ------------- | ------------- | 
+| **System requirements covered:** | /LD10/, /LD20/, /NF20/, /LF20/, /LF30/ |
+| **Service:** | Validate file, Parse file, Return settings |
+| **Interfaces:** | Function extract settings from config file |
+| **External Data:** | Configuration file |
+| **Storage location:** |  |
 ## <a name="5.3"></a>5.3. <SUBMOD.001.002>: Server Host	
-![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Architecture%20Specification/Server%20Host.PNG)
+| **<SUBMOD.001.002>** | Server Host |
+| ------------- | ------------- | 
+| **System requirements covered:** | /NF10/, /NF30/, /LF30/, /LF40/, /LF50/ |
+| **Service:** | Authenticate user, Set up servers, Host servers |
+| **Interfaces:** | Settings from parser |
+| **External Data:** | none |
+| **Storage location:** |  |
 ## <a name="5.4"></a>5.4. <MOD.002>: User Interface
-![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Architecture%20Specification/User%20Interface.PNG)	
+| **<MOD.002>** | User Interface |
+| ------------- | ------------- | 
+| **System requirements covered:** | /LD20/, /LF10/ |
+| **Service:** | User communication, Select configuration file |
+| **Interfaces:** | Configuration file, Command line or graphical user interface to start server |
+| **External Data:** | none |
+| **Storage location:** |  |
 ## <a name="5.5"></a>5.5. <MOD.003>: Logger	
-![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Architecture%20Specification/Logging.PNG)
+| **<MOD.003>** | Logger |
+| ------------- | ------------- | 
+| **System requirements covered:** | /LF60/ |
+| **Service:** | Logs messages or events to file and to the UI |
+| **Interfaces:** | Logging message |
+| **External Data:** | Log file |
+| **Storage location:** |  |
 
 # <a name="6."></a>6. Technical Concepts	
 ## <a name="6.1"></a>6.1. Persistence	
