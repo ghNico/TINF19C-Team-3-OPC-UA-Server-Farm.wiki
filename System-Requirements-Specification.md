@@ -1,6 +1,14 @@
-# 1.	Introduction	
+[1. Introduction](#1.)
+[1.1 Product Environment](#1.1)
+[1.2 Use Case](#1.2)
+[1.2.1 <UC.001> Set server profiles](#1.2.1)
+[1.2.2 <UC.002> Starting server farm](#1.2.2)
+[1.2.3 <UC.003> Testing OPC UA Client(s)](#1.2.3)
+[2. Product Requirements](#2.)
+
+# <a name="1."></a> 1.	Introduction	
 The goal of this project is to develop a Server farm which supports the testing of OPC UA Cli-ents. The Server farm should provide multiple virtual OPC UA Server via Network. These virtu-al OPC UA Server profiles should be parameterizable via an AutomationML configuration file (in CAEX 3.0).  In conclusion, the software should simulate multiple OPC UA Servers on one computer for testing OPC UA Clients. The target group are developer and tester of applica-tions with OPC UA Client-Interface. The documentation of the software as well as the docu-mentation of the development and project is also part of the goal.
-## 1.1.	Product Environment
+## <a name="1.1"></a>1.1.	Product Environment
 PC UA (Open Platform Communications United) is a standardized and safe exchange of data and information for industry automation between machines, devices, computers and services from different industry sectors. Therefore, it is independent of programming languages, oper-ating systems and system suppliers [1].
 
 The main parts of an OPC UA environment are an OPC server and client. The server is the foundation of the OPC communication, it implemented the OPC interfaces. The client is the logical counterpart to the server and can get data from it. An OPC test client is a special client that can test the function and configuration of an OPC server [2]. In the context of this project, OPC UA Client-Expert [3] will be used as test client.
@@ -12,16 +20,16 @@ This OPC UA server backend will be implemented via open62541-Stack. It is an ope
 
 The server farm will be running via one system. That means that all server profiles will be simulated via one device. And this server farm will be tested via the already mentioned test client. 
 ![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/Product%20Environment.PNG)	
-## 1.2.	Use Cases	
+## <a name="1.2"></a> 1.2.	Use Cases	
 The software will implement an OPC UA Server farm, which runs on one device. The virtual OPC UA Servers will be parameterizable with the Server profiles. Each virtual Server will be able to be tested via OPC UA Client UA-Expert from the user.
 ![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/Usecase.PNG)
-### 1.2.1.	<UC.001> Set server profiles	
+### <a name="1.2.1"></a>1.2.1.	<UC.001> Set server profiles	
 ![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/set%20server%20profiles.PNG)
-### 1.2.2.	<UC.001> Starting server farm	
+### <a name="1.2.2"></a>1.2.2.	<UC.002> Starting server farm	
 ![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/starting%20server%20farm.PNG)
-### 1.2.3.	<UC.001> Testing OPC UA Client(s)
+### <a name="1.2.3"></a>1.2.3.	<UC.003> Testing OPC UA Client(s)
 ![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/testing.PNG)
-# 2.	Product Requirements
+# <a name="2."></a>2.	Product Requirements
 The following functionalities shall be supported by the system.	
 ## 2.1.	/LF10/Command Line Inteface
 The User can interact with the tool via Command Line for ease of use and automatability.
