@@ -151,7 +151,7 @@ To test the whole system working together, we will design a test plan for testma
 The program and source code are available on GitHub and therefore accessible for everyone.
 	
 # <a name="7."></a>7. References	
-[1] 	N. Baitinger, „DD2AML Converter - SAS,“ DHBW, 2020.
+[1] 	N. Baitinger, „DD2AML Converter - SAS,“ [Online]. Available: https://github.com/WAntonia/TINF18C_Team_3_DD2AML-Converter/tree/master/PROJECT/SAS. [Zugriff am 08 11 2020]
 
 [2] 	Wikipedia, „CAEX – Wikipedia,“ [Online]. Available: https://de.wikipedia.org/wiki/CAEX. [Zugriff am 08 11 2020].
 
