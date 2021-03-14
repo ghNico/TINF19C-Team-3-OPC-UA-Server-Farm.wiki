@@ -114,8 +114,7 @@ All important information such as unexpected errors, but also successful operati
 	
 # <a name="5."></a>5. Subsystemspecification	
 ## <a name="5.1"></a>5.1. <MOD.001>: Core Library	
-| **<MOD.001>** | Core Library | 
-| ------- | ------- | 
+| **<MOD.001>** | Core Library |  
 | **System requirements covered:** | /NF40/ |
 | **Service:** | Host an OPC UA server farm |
 | **Interfaces:** | Function to run a server with settings according to given configuration file |
