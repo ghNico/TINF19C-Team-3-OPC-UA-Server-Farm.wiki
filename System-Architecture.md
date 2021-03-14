@@ -114,7 +114,13 @@ All important information such as unexpected errors, but also successful operati
 	
 # <a name="5."></a>5. Subsystemspecification	
 ## <a name="5.1"></a>5.1. <MOD.001>: Core Library	
-![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Architecture%20Specification/Core%20Library.PNG)
+**<MOD.001>** | Core Library 
+ - | - 
+**System requirements covered:** | /NF40/
+**Service:** | Host an OPC UA server farm
+**Interfaces:** | Function to run a server with settings according to given configuration file
+**External Data:** | Configuration file
+**Storage location:** | 
 ## <a name="5.2"></a>5.2. <SUBMOD.001.001>: Parser	
 ![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Architecture%20Specification/CAEX%203.0%20Parser.PNG)
 ## <a name="5.3"></a>5.3. <SUBMOD.001.002>: Server Host	
