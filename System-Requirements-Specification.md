@@ -1,10 +1,28 @@
 [1. Introduction](#1.)
+
 [1.1 Product Environment](#1.1)
+
 [1.2 Use Case](#1.2)
+
 [1.2.1 <UC.001> Set server profiles](#1.2.1)
+
 [1.2.2 <UC.002> Starting server farm](#1.2.2)
+
 [1.2.3 <UC.003> Testing OPC UA Client(s)](#1.2.3)
+
 [2. Product Requirements](#2.)
+
+[2.1 /LF10/Command Line Interface](#2.1)
+
+[2.2 /LF20/File validation](#2.2)
+
+[2.3 /LF30/Server configuration](#2.3)
+
+[2.4 /LF40/Server startup](#2.4)
+
+[2.5 /LF50/Server shutdown](#2.5)
+
+[2.6 /LF60/Logging](#2.6)
 
 # <a name="1."></a> 1.	Introduction	
 The goal of this project is to develop a Server farm which supports the testing of OPC UA Cli-ents. The Server farm should provide multiple virtual OPC UA Server via Network. These virtu-al OPC UA Server profiles should be parameterizable via an AutomationML configuration file (in CAEX 3.0).  In conclusion, the software should simulate multiple OPC UA Servers on one computer for testing OPC UA Clients. The target group are developer and tester of applica-tions with OPC UA Client-Interface. The documentation of the software as well as the docu-mentation of the development and project is also part of the goal.
@@ -31,19 +49,19 @@ The software will implement an OPC UA Server farm, which runs on one device. The
 ![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/testing.PNG)
 # <a name="2."></a>2.	Product Requirements
 The following functionalities shall be supported by the system.	
-## 2.1.	/LF10/Command Line Inteface
+## <a name="2.1"></a>2.1.	/LF10/Command Line Inteface
 The User can interact with the tool via Command Line for ease of use and automatability.
 The User can specify a configuration file and a port or default settings will be used.
-## 2.2.	/LF20/File validation
+## <a name="2.2"></a>2.2.	/LF20/File validation
 The specified configuration file is checked for validity.
 If errors occur they will be logged.
-## 2.3.	/LF30/Server configuration
+## <a name="2.3"></a>2.3.	/LF30/Server configuration
 The Server shall be configured according to the specified configuration file and port.
-## 2.4.	/LF40/Server startup
+## <a name="2.4"></a>2.4.	/LF40/Server startup
 The server starts after the configuration finished successfully.
-## 2.5.	/LF50/Server shutdown
+## <a name="2.5"></a> 2.5.	/LF50/Server shutdown
 The server stopps after external interupt.
-## 2.6. /LF60/Logging
+## <a name="2.6"></a>2.6. /LF60/Logging
 Errors and Events shall be logged to the comman line or a logfile.
 # 3.	Product Data	
 ## 3.1	/LD10/Configuration File in CAEX 3.0	
