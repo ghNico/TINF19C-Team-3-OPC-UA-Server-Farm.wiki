@@ -64,11 +64,32 @@ The server farm will be running via one system. That means that all server profi
 The software will implement an OPC UA Server farm, which runs on one device. The virtual OPC UA Servers will be parameterizable with the Server profiles. Each virtual Server will be able to be tested via OPC UA Client UA-Expert from the user.
 ![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/Usecase.PNG)
 ### <a name="1.2.1"></a>1.2.1.	<UC.001> Set server profiles	
-![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/set%20server%20profiles.PNG)
+| **Related Business Process:** | <BP.001>: Simplified testing of OPC UA clients |
+| ------------- | ------------- | 
+| **Use Case Objectives:** | User wants to set server profiles before starting the server farm. |
+| **System Boundary:** | Server farm and profiles itself are the system boundary. |
+| **Precondition:** | OPC UA server profiles must be defined, User know what kind of profile he needs |
+| **Postcondition on success:** | Server profiles must work with the server farm |
+| **Involved roles:** | User, OPC UA server profiles and OPC UA servers (Server farm). |
+| **Triggering Event:** | User want to select the server profiles before starting the server farm |
 ### <a name="1.2.2"></a>1.2.2.	<UC.002> Starting server farm	
-![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/starting%20server%20farm.PNG)
+| **Related Business Process:** | <BP.001>: Simplified testing of OPC UA clients |
+| ------------- | ------------- | 
+| **Use Case Objectives:** | User wants to set server profiles before starting the server farm. |
+| **System Boundary:** | Server farm is the system boundary. |
+| **Precondition:** | The selected profiles must be loaded into the OPC UA servers |
+| **Postcondition on success:** | The servers must be starting without errors. |
+| **Involved roles:** | User, OPC UA server profiles and OPC UA servers (Server farm). |
+| **Triggering Event:** | User want to start the server farm with already selected profiles. |
 ### <a name="1.2.3"></a>1.2.3.	<UC.003> Testing OPC UA Client(s)
-![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/PROJECT/System%20Requirements%20Specification/testing.PNG)
+| **Related Business Process:** | <BP.001>: Simplified testing of OPC UA clients |
+| ------------- | ------------- | 
+| **Use Case Objectives:** | User wants to set server profiles before starting the server farm. |
+| **System Boundary:** | The running server farm is the system boundary. |
+| **Precondition:** | OPC UA servers must be started with the selected profiles, Installation of test client |
+| **Postcondition on success:** | The servers must run without errors. |
+| **Involved roles:** | User, OPC UA server profiles and OPC UA servers (Server farm). |
+| **Triggering Event:** | Start of the testing with the test client. And starting the server(s) with the fitting profile(s). |
 
 # <a name="2."></a>2.	Product Requirements
 The following functionalities shall be supported by the system.	
