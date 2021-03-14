@@ -1,6 +1,6 @@
 - [1. Introduction](#1.)
 
--- [1.1 Product Environment](#1.1)
+  - [1.1 Product Environment](#1.1)
 
 [1.2 Use Case](#1.2)
 
