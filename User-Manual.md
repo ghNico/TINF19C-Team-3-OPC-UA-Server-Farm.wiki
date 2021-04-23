@@ -3,7 +3,7 @@
 * [1. Glossar](#glossar)
 * [2. Introduction](#introduction)
 * [3. Installation](#installation)
-    * [3.1 DEMO](#installtion-1)
+    * [3.1 Installing open62541 library on Linux](#installtion-1)
     * [3.2 DEMO](#installtion-2)
 
 
@@ -28,22 +28,13 @@ DEMO Introduction
 DEMO Installation
 
 ## <a name="installation-1"></a> 3.1 DEMO
-DEMO
-
-## <a name="installation-2"></a> 3.1 DEMO
-DEMO
-
-
-
-
-
-# Debian/Ubuntu
+### Debian/Ubuntu
 
 * `sudo add-apt-repository ppa:open62541-team/ppa`
 * `sudo apt-get update`
 * `sudo apt-get install libopen62541-1-dev`
 
-# Compile from sources
+### Compile from sources
 Install following dependencies on your system
 
 * git
@@ -64,3 +55,11 @@ Run following commands in terminal
 * `cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo -UA_ENABLE_DISCOVERY_MULTICAST=ON -UA_ENABLE_ENCRYPTION=ON -UA_NAMESPACE_ZERO=FULL -UA_ENABLE_SUBSCRIPTIONS=ON ..`
 * `make`
 * `sudo make install`
+
+## <a name="installation-2"></a> 3.1 DEMO
+DEMO
+
+
+
+
+
