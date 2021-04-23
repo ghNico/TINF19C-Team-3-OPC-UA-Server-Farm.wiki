@@ -1,12 +1,12 @@
 # User Manual
 
-##Table of Contents:
+## Table of Contents:
 
-[1. Glossar] (#glossar)
+[1. Glossar](#glossar)
 
 
 
-## <a name="glossar"></a> 1. Glossar
+# <a name="glossar"></a> 1. Glossar
 
 
 
