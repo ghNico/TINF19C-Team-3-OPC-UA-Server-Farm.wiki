@@ -1,15 +1,18 @@
 ## Table of Contents:
 
-* [1. Glossar](#glossar)
-* [2. Introduction](#introduction)
-* [3. Installation](#installation)
-    * [3.1 Installing open62541 library on Linux](#installation-1)
-    * [3.2 DEMO](#installtion-2)
+* [1. Glossar](#1)
+* [2. Introduction](#2)
+* [3. Installation](#3)
+    * [3.1 Installing open62541 library on Linux](#3-1)
+    * [3.2 DEMO](#3-2)
+* [4. Starting Server Farm](#4)
+* [5. Load AML File in Server](#5)
+* [6. Specification for AML File](#6)
 
 
 
 
-# <a name="glossar"></a> 1. Glossar
+# <a name="1"></a> 1. Glossar
 **AML:** Automation Markup Language is an open standard data format for storing and exchanging plant planning data.
 
 **AMLX:** AML Package
@@ -21,13 +24,13 @@
 
 
 
-# <a name="introduction"></a> 2. Introduction
+# <a name="2"></a> 2. Introduction
 DEMO Introduction
 
-# <a name="installation"></a> 3. Installation
+# <a name="3"></a> 3. Installation
 DEMO Installation
 
-## <a name="installation-1"></a> 3.1 Installing open62541 library on Linux
+## <a name="3-1"></a> 3.1 Installing open62541 library on Linux
 ### Debian/Ubuntu
 
 * `sudo add-apt-repository ppa:open62541-team/ppa`
@@ -56,8 +59,18 @@ Run following commands in terminal
 * `make`
 * `sudo make install`
 
-## <a name="installation-2"></a> 3.1 DEMO
+## <a name="3-2"></a> 3.1 DEMO
 DEMO
+
+## <a name="4"></a> 4. Starting Server Farm
+DEMO
+
+## <a name="5"></a> 5. Load AML File in Server
+DEMO
+
+## <a name="6"></a> 6. Specification for AML File
+DEMO
+
 
 
 
