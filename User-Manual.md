@@ -1,10 +1,10 @@
 ## Table of Contents:
 
-1. [Glossar](#glossar)
-2. [Introduction](#introduction)
-3. [Installation](#installation)
-   3.1 [DEMO](#installtion-1)
-   3.2 [DEMO](#installtion-2)
+* [1. Glossar](#glossar)
+* [2. Introduction](#introduction)
+* [3. Installation](#installation)
+    * [3.1 DEMO](#installtion-1)
+    * [3.2 DEMO](#installtion-2)
 
 
 
