@@ -11,9 +11,13 @@
 
 # <a name="glossar"></a> 1. Glossar
 **AML:** Automation Markup Language is an open standard data format for storing and exchanging plant planning data.
+
 **AMLX:** AML Package
+
 **CAEX:** Computer-Aided Engineering Exchange
+
 **OPC UA:** Open Platform Communications Unified Architecture is a standard for data exchange as a platform-independent, service oriented architecture.
+
 
 
 
