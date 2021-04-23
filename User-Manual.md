@@ -3,7 +3,7 @@
 * [1. Glossar](#glossar)
 * [2. Introduction](#introduction)
 * [3. Installation](#installation)
-    * [3.1 Installing open62541 library on Linux](#installtion-1)
+    * [3.1 Installing open62541 library on Linux](#installation-1)
     * [3.2 DEMO](#installtion-2)
 
 
@@ -27,7 +27,7 @@ DEMO Introduction
 # <a name="installation"></a> 3. Installation
 DEMO Installation
 
-## <a name="installation-1"></a> 3.1 DEMO
+## <a name="installation-1"></a> 3.1 Installing open62541 library on Linux
 ### Debian/Ubuntu
 
 * `sudo add-apt-repository ppa:open62541-team/ppa`
