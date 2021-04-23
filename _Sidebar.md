@@ -2,4 +2,6 @@
 * [System Requirements Specification](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/System-Requirements-Specification)
 * [System Architecture](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/System-Architecture)
 * [Moduldokumentation](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/Moduldokumentation)
+* [Systemtestplan](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/Systemtestplan)
+* [Systemtestplan](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/Systemtestreport)
 * [User Manual](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/User-Manual)
