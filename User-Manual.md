@@ -21,6 +21,10 @@
 
 **OPC UA:** Open Platform Communications Unified Architecture is a standard for data exchange as a platform-independent, service oriented architecture.
 
+**Open65241:** Open source implementation of OPC UA
+
+**GUI:** Graphical User Interface
+
 
 
 
