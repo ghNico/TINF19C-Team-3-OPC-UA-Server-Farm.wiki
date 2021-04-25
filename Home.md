@@ -3,7 +3,8 @@
 ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/Logo.PNG)
 
 
-In this wiki you can find the documentation of developing this project and a user manual.
+The whole wiki is written and developed by Niclas Hörber, Nico Fischer, Daniel Zichler, Philipp Förster and Niklas Huber.
+It contains the documentation of developing this project and an user manual. 
 
 ## The goals of this project
 The goal of this project is to develop a server farm which supports the testing of OPC UA clients. The server farm should provide multiple virtual OPC UA server via network. These virtual OPC UA server profiles should be parameterizable via an AutomationML configuration file (in CAEX 3.0).  
