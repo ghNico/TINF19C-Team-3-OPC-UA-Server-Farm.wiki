@@ -16,7 +16,7 @@
 * [10. Appendix](#10)
 
 # <a name="1"></a> 1. Scope
-DEMO
+The Module Documentation (MOD) describes the architecture, the interfaces and the main features of the module. It also describes the module/component test including the results. It can also serve as a programming or integration manual for the module. If there are some risks related to the module itself, they shall be noted and commented within this document.
 
 
 # <a name="2"></a> 2. Author of this document
