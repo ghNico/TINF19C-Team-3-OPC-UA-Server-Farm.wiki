@@ -137,7 +137,7 @@ All important information such as unexpected errors, but also successful operati
 ## <a name="6.1"></a>6.1. Persistence	
 Servers can be created using the CAEX config files. They must be stored on the user’s local drive in order to be imported by the program. 
 ## <a name="6.2"></a>6.2. User Interface	
-To create new servers, a UI is needed. There will either be a console application or a graphical user interface. 
+To start the server farm, a UI is needed. There will either be a graphical user interface.  
 ## <a name="6.3"></a>6.3. Ergonomics
 The GUI will have a simple and clean look. A standard, easy to read font will be used. It should work intuitive without the need of a usage guide. Since there are not many elements needed, this should be relatively easy to achieve.	
 ## <a name="6.4"></a>6.4. Communication with other IT-Systems
