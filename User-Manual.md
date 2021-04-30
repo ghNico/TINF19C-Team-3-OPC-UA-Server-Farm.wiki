@@ -10,6 +10,7 @@
 * [6. Specification for AML File](#6)
 
 
+The goal of this User Manual is to guide the user through the installation of this project.
 
 
 # <a name="1"></a> 1. Glossar
