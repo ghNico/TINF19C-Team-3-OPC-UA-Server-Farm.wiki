@@ -31,8 +31,9 @@
 
 # <a name="1."></a>1. Introduction
 The project is about creating a server farm in order to test OPC UA clients locally. It must be able to run many instances of servers which will be accessible via network. They will be 
-configured using AutomationML / CAEX 3.0
-There will be 10 preconfigured servers that cover different use cases for the clients.
+configured using an AutomationML / CAEX 3.0 xml files.
+We will provide 10 configurations for possible servers that cover different use cases for the clients. Additionally, any user could create their own files for servers.
+
 	
 ## <a name="1.1"></a>1.1 Glossar	
 **AutomationML** Automation Markup Language is an open standard data format for storing and exchanging plant planning data. [1]
@@ -46,19 +47,26 @@ There will be 10 preconfigured servers that cover different use cases for the cl
 **Open65241** Open source implementation of OPC UA [3]
 
 # <a name="2."></a>2. System Overview	
-In order to create a new server instance, the user must provide a configuration file for it. This file will be interpreted and according to that, the server settings will be changed. After that, the server is going to start and you should be able to connect to the server using the OPC UA Client UA-Expert.
+In order to start the server farm, the user must provide a configuration file for each server. These files will be interpreted and according to that, the server settings and models will be changed. After that, the servers start and you should be able to connect to the them using the OPC UA Client UA-Expert.
 ## <a name="2.1"></a>2.1. System Environment
-There will be one library containing the key functionality and a second one for the UI. By now, it could either be a console application or a graphical one.
-The core library contains logic to interpret the configuration files and is able to create new server instances. For this, the open62541 stack library is used.
-It is used in the main program with the UI, where the user can start servers.
-Splitting up UI and logic allows us and other programmers to build different applications based on the server farms code.
+There will be one shared library containing the key functionality. It can be used by the UI, which is only provided for Windows. It is a graphical user interface which lets users pick con-figuration files and start servers. In addition to that, basic logging will be visible there. 
+The core library contains logic to interpret the configuration files and is able to create new server instances based on the previously parsed file.
+The parser uses pugixml, a library which helps interpreting xml files.
+For the servers, the open62541 stack library is used.
+Splitting up UI and logic allows us and other programmers to build different applications, such as user interfaces, based on the server farms code.
+
 	
 ## <a name="2.2"></a>2.2.Software Environment
-The open62541 stack is coded in the programming language C (C99). There should be no problem running it from Windows or Linux, because the C runtime is already included in the compiled program.	
+The open62541 stack is coded in the programming languages C and C++. Our server farm as well as the parser is coded in C++. For the UI, C# is used.
+There should be no problem running the server farm from Windows or Linux, because the C runtime is already included in the compiled program.
+The UI requires the .NET Framework to be installed on the users computer.
+	
 ## <a name="2.3"></a>2.3. Quality Goals	
 The following quality goals for the OPC UA server farm shall be considered:
 ### <a name="2.3.1"></a>2.3.1. Usability	
-The 10 provided configurations for the servers should cover most of the users use cases. That way, users don’t have to deal with the configs and can focus on testing the client. It would be best to have a graphical user interface with for example a selection box to choose the config or a button which opens the systems file dialog to select a custom one.
+The 10 provided configurations for the servers should cover most of the users use cases. That way, users don’t have to deal with the configs and can focus on testing the client. 
+To make the setup even easier, a graphical user interface is provided. It is easy and straight forward to use. To for example load all config files, the systems file dialog will show up. Here they can be marked.
+
 ### <a name="2.3.2"></a>2.3.2. Maintainability	
 Software principles like SOLID help to keep software maintainable and flexible. Future changes will not force a lot of refactoring, so the implementation of new features does not cause trouble.
 We will try to focus on clean code and self-explanatory code.
