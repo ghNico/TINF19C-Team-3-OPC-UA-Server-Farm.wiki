@@ -97,7 +97,7 @@ All important information such as unexpected errors, but also successful operati
 | ------------- | ------------- | 
 | **System requirements covered:** | /NF40/ |
 | **Service:** | Host an OPC UA server farm |
-| **Interfaces:** | Function to run a server with settings according to given configuration file |
+| **Interfaces:** | Start servers, stop servers |
 | **External Data:** | Configuration file |
 | **Storage location:** |  |
 ## <a name="5.2"></a>5.2. <SUBMOD.001.001>: Parser	
@@ -105,7 +105,7 @@ All important information such as unexpected errors, but also successful operati
 | ------------- | ------------- | 
 | **System requirements covered:** | /LD10/, /LD20/, /NF20/, /LF20/, /LF30/ |
 | **Service:** | Validate file, Parse file, Return settings |
-| **Interfaces:** | Function extract settings from config file |
+| **Interfaces:** | Import file |
 | **External Data:** | Configuration file |
 | **Storage location:** |  |
 ## <a name="5.3"></a>5.3. <SUBMOD.001.002>: Server Host	
@@ -113,7 +113,7 @@ All important information such as unexpected errors, but also successful operati
 | ------------- | ------------- | 
 | **System requirements covered:** | /NF10/, /NF30/, /LF30/, /LF40/, /LF50/ |
 | **Service:** | Authenticate user, Set up servers, Host servers |
-| **Interfaces:** | Settings from parser |
+| **Interfaces:** | Run Server based on config |
 | **External Data:** | none |
 | **Storage location:** |  |
 ## <a name="5.4"></a>5.4. <MOD.002>: User Interface
@@ -121,7 +121,7 @@ All important information such as unexpected errors, but also successful operati
 | ------------- | ------------- | 
 | **System requirements covered:** | /LD20/, /LF10/ |
 | **Service:** | User communication, Select configuration file |
-| **Interfaces:** | Configuration file, Command line or graphical user interface to start server |
+| **Interfaces:** | Graphical user interface to start / stop / congigure server, Logs |
 | **External Data:** | none |
 | **Storage location:** |  |
 ## <a name="5.5"></a>5.5. <MOD.003>: Logger	
