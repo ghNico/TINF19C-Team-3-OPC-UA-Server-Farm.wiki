@@ -26,7 +26,18 @@ DEMO
 DEMO
 
 ## <a name="3-1"></a> 3.1 User View
-DEMO
+This Module is the most important Module because it handels the servers. It starts them, load the data from the selected file into the corrosponding server and shut down the servers, if requierd. So, it also contains the logic for parsing and displaying the data from the configuration files.
+This module contains the submodules "Parser" and "Server Host". 
+
+So from the users perspective, the module is supposed to:
+
+1. Parsing the selected configuration files to the right format.
+
+2. Start, update and shut down the simulated servers.
+
+3. Display the properties from configuration files in each server.
+
+So, this module should fullfill following Product requirements: LF20, LF30, LF40, LF50.
 
 ## <a name="3-2"></a> 3.2 Requirements
 DEMO
