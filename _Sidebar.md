@@ -1,6 +1,6 @@
 * [Home](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki)
 * [System Requirements Specification](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/System-Requirements-Specification)
-* [System Architecture](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/System-Architecture)
+* [System Architecture Specification](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/System-Architecture)
 * Moduldocumentation
     * [MOD.001: Core Library](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/MOD.001:-CoreLibrary)
         * [SUBMOD.001.001: Parser](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/SUBMOD.001.001:-Parser)
