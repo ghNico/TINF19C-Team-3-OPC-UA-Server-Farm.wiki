@@ -21,9 +21,19 @@ The Module Documentation (MOD) describes the architecture, the interfaces and th
 
 
 # <a name="2"></a> 2. Definitions
-AML
+**AML** Automation Markup Language
 
-Test Client
+**Test Client** for testing and developing the _OPC UA Client UA-Expert_ was used
+
+**SAS** System Architecture Specification
+
+**SRS** System Requirements Specification
+
+**STP** System Test Plan
+
+**STR** System Test Report
+
+
 
 # <a name="3"></a> 3. Module Requirements
 
