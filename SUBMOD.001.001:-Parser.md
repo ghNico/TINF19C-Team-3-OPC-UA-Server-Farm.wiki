@@ -43,8 +43,7 @@ DEMO
 DEMO
 
 ## <a name="5-1"></a> 5.1 Risks
-DEMO
-
+ So it is necessary that the parsing work correctly. This means a configuration file with structure will be parsed correct into the right format, without bugs or something like that. If the file does have an wrong structure it musst be recoginzed, logged and most important not load into the server.
 
 # <a name="6"></a> 6. Implementation
 DEMO
