@@ -26,7 +26,6 @@ AML
 Test Client
 
 # <a name="3"></a> 3. Module Requirements
-DEMO
 
 ## <a name="3-1"></a> 3.1 User View
 This Module is the most important Module because it handels the servers. It starts them, load the data from the selected file into the corrosponding server and shut down the servers, if requierd. So, it also contains the logic for parsing and displaying the data from the configuration files.
