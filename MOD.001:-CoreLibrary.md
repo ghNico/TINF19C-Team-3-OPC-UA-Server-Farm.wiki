@@ -19,15 +19,16 @@ The Module Documentation (MOD) describes the architecture, the interfaces and th
 
 
 # <a name="2"></a> 2. Definitions
-DEMO
+AML
 
+Test Client
 
 # <a name="3"></a> 3. Module Requirements
 DEMO
 
 ## <a name="3-1"></a> 3.1 User View
 This Module is the most important Module because it handels the servers. It starts them, load the data from the selected file into the corrosponding server and shut down the servers, if requierd. So, it also contains the logic for parsing and displaying the data from the configuration files.
-This module contains the submodules "Parser" and "Server Host". 
+This module contains the submodules "Parser" and "Server Host" both described in an additional module documentation. 
 
 So from the users perspective, the module is supposed to:
 
@@ -37,16 +38,34 @@ So from the users perspective, the module is supposed to:
 
 3. Display the properties from configuration files in each server.
 
-So, this module should fullfill following Product requirements: LF20, LF30, LF40, LF50.
-
 ## <a name="3-2"></a> 3.2 Requirements
-DEMO
+
+This module implements the following requirements: LF20, LF30, LF40, LF50.
+
+According to LF20 the configuration files should be checked for validity. It should be checked if the node structure in the configuration AML file is validity. So in other words it should be checked if the configuration file is readable. This is handled in the submodule parser.
+
+If the configuration file passed the file validation the server should be configurable with this file, like described in LF30. So the Parser give the properties for configuration to the submodul server host.
+
+LF40 is handled by the submodule Server Host. It starts the server and load the corresponding properties from the configuration file into the server.
+
+If the server should be stopped or shut down like in LF50 the Server Host submodule is handeling this action. 
+
 
 ## <a name="3-1"></a> 3.3 Module Context
-DEMO
+The Core Library is the most important module of the whole system. So all other modules work directly together with the Core Library.
+
+The user select a configuration file in the "User Interface". The selected file is parsed into the right format by the "Parser" and then sends the required properties from it to the "Server Host" for loading them into the server. The Core Library also uses the module “Logger” to create and write logs.
+
+To communicate with the user, this module uses its submodules. For instance, the "Server Host" to load the properties in the server, which can be seen with the test client.
 
 
 # <a name="4"></a> 4. Analysis
+The Core Library module needs to be able to convert a AML configuration file into the format that can be load into an OPC UA server.
+
+Therefore, the module contains two other modules, the "Parser" and the "Server host", as well as other important information needed for loading and display data in the server. 
+
+The essential element of the Library is the ruleset for the conversion. Some questions remain open:
+
 DEMO
 
 
@@ -54,11 +73,13 @@ DEMO
 DEMO
 
 ## <a name="5-1"></a> 5.1 Risks
-DEMO
+This module is the main part of the entire system, so the risk is the most important to be handled. It contains the “Parser” that is responsible for the parsing and the “Server Host” module whose result is needed to load into the server and thus to return something to the user. These modules are described separately, so their risks and how to handle them, can be read in the mentioned module documentations.
+
+However, this module contains the ruleset for parsing and loading the configuration file into the server. So it is necessary that the communication between the submodules work correctly. This means that it is very important that the parser sends all relevant properties correctly to the "Server Host". The communication to the other modules is also a very important, because if they don´t work correctly the whole system can work incorrectly. For example the communication with the "Logger". If that works not correct and the user is selecting a configuration file with wrong structure. The system would recognize the wrong structure and would try to write it into the logs. Due to the communcation problem it would write no or wrong logs. So the user isn´t able to see why server isn´t starting. 
 
 
 # <a name="6"></a> 6. Implementation
-DEMO
+_macht es hier sinn die Struktur der AML Fils zu erklären?_
 
 
 # <a name="7"></a> 7. Module Test
