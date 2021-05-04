@@ -46,7 +46,23 @@ DEMO
  So it is necessary that the parsing work correctly. This means a configuration file with structure will be parsed correct into the right format, without bugs or something like that. If the file does have an wrong structure it musst be recoginzed, logged and most important not load into the server.
 
 # <a name="6"></a> 6. Implementation
-DEMO
+In order to extract the settings for the server from the configuration file, it needs to be parsed.
+Every xml element has its own C++ struct, where all attributes and child nodes are hold.
+Take a look at the InstanceHierachy for example:
+
+`<InstanceHierarchy Name="InstanceHierarchy">
+    <Version>0</Version>
+    <Description>This is the instance hierarchy</ Description >
+    <InternalElement Name="Line0" ID="8d986841-6fe0-4b1e-9bfa-2e582eed260b">
+	<!-- more attributes / elements -->
+    </InternalElement>
+    <InternalElement Name="Line1" ID="8d986841-6fe0-4b1e-9bfa-2e582eed260b">
+	<!-- more attributes / elements -->
+    </InternalElement>
+
+  </InstanceHierarchy>
+`
+
 
 
 # <a name="7"></a> 7. Module Test
