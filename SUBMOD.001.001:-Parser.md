@@ -66,7 +66,7 @@ The following shows e.g. the structure of an Instance Hierarchy:
 
 To parse it in C++, the following struct is used:
 
-```xml
+```c++
 struct instance_hierarchy
 {
     header_struct header;
