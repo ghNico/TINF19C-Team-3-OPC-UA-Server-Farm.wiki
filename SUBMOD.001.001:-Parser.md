@@ -48,8 +48,8 @@ DEMO
 # <a name="6"></a> 6. Implementation
 In order to extract the settings for the server from the configuration file, it needs to be parsed.
 Every xml element has its own C++ struct, where all attributes and child nodes are hold.
-Take a look at the InstanceHierachy for example:
 
+The following shows e.g. the structure of an Instance Hierarchy:
 
 ```xml
 <InstanceHierarchy Name="InstanceHierarchy">
@@ -64,7 +64,18 @@ Take a look at the InstanceHierachy for example:
 </InstanceHierarchy>
 ```
 
+To parse it in C++, the following struct is used:
 
+```xml
+struct instance_hierarchy
+{
+    header_struct header;
+
+    vector<internal_element> internal_elements;
+};
+```
+
+All basic information like the version, name, etc. is put in the header. Almost every xml node could have this information, therefore it is present in most of the structs. All internal elements are present in the vector.
 
 
 
