@@ -43,10 +43,10 @@ DEMO
 DEMO
 
 ## <a name="5-1"></a> 5.1 Risks
- So it is necessary that the parsing work correctly. This means a configuration file with structure will be parsed correct into the right format, without bugs or something like that. If the file does have an wrong structure it musst be recoginzed, logged and most important not load into the server.
+So it is necessary that the parsing work correctly. This means a configuration file with structure will be parsed correct into the right format, without bugs or something like that. If the file does have an wrong structure it musst be recoginzed, logged and most important not load into the server.
 
 # <a name="6"></a> 6. Implementation
-In order to extract the settings for the server from the configuration file, it needs to be parsed.
+In order to extract the properties for the server from the configuration file, it needs to be parsed.
 Every xml element has its own C++ struct, where all attributes and child nodes are hold.
 
 The following shows e.g. the structure of an Instance Hierarchy:
