@@ -51,13 +51,21 @@ Every xml element has its own C++ struct, where all attributes and child nodes a
 Take a look at the InstanceHierachy for example:
 
 `<InstanceHierarchy Name="InstanceHierarchy">`
+
     `<Version>0</Version>`
+
     `<Description>This is the instance hierarchy</ Description >`
+
     `<InternalElement Name="Line0" ID="8d986841-6fe0-4b1e-9bfa-2e582eed260b">`
+
 	`<!-- more attributes / elements -->`
+
     `</InternalElement>`
+
     `<InternalElement Name="Line1" ID="8d986841-6fe0-4b1e-9bfa-2e582eed260b">`
+
 	`<!-- more attributes / elements -->`
+
    ` </InternalElement>`
 
   `</InstanceHierarchy>`
