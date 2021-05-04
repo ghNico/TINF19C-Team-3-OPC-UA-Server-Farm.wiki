@@ -75,9 +75,9 @@ struct instance_hierarchy
 };
 ```
 
-All basic information like the version, name, etc. is put in the header. Almost every xml node could have this information, therefore it is present in most of the structs. All internal elements are present in the vector.
+All basic information like the version, name, etc. is put in the header. Almost every xml node could have this information, therefore it is present in most of the structs. All Internal Elements are present in the vector.
 
-This is some sample xml code for an internal element:
+This is some sample xml code for an Internal Element:
 
 ```xml
 <InternalElement Name="Rob1" ID="252fa13c-3512-434d-acc2-c871bbe85956" RefBaseSystemUnitPath="SystemUnitClassLib/NewRobot">
@@ -117,6 +117,78 @@ struct internal_element
 }
 ```
 
+This example shows that an Internal Element can contain a vector of more Internal Elements. This means, that you can stack those elements infinitely.
+
+To parse this, this method is used:
+
+```cpp
+vector<internal_element> get_internal_elements(pugi::xml_node node)
+{
+	vector<internal_element> internal_elements{};
+	for (const auto internal_element_path : node.select_nodes("InternalElement"))
+	{
+		const auto internal_element_node = internal_element_path.node();
+		internal_element internal_element{
+			get_header(internal_element_node),
+			get_supported_role_classes(internal_element_node),
+			get_internal_links(internal_element_node),
+			get_role_requirements(internal_element_node),
+			get_attributes(internal_element_node),
+			get_external_interfaces(internal_element_node),
+			get_internal_elements(internal_element_node)
+		};
+		internal_elements.push_back(internal_element);
+	}
+	return internal_elements;
+}
+```
+
+In the parent xml node (Instance Hierarchy), all Internal Elements are searched. For each element, the struct is created. Since it consists of more structs, which are also used in other parts, every struct has its own get-function. This is also needed for recustion. Because the depth is unknown, you cannot stack for loops. The termination condition is found in the for loop. If no more child Internal Elements are found, recursion comes to an end.
+
+Here is the get_header function as an example
+
+```cpp
+header_struct get_header(const pugi::xml_node node)
+{
+	return header_struct{
+		node.select_node("Description").node().text().get(),
+		node.select_node("Copyright").node().text().get(),
+		get_additional_information(node),
+		get_source_object_information(node),
+		node.attribute("ChangeMode").value(),
+		node.select_node("Version").node().text().get(),
+		get_revisions(node),
+		node.attribute("Name").value(),
+		node.attribute("ID").value()
+	};
+}
+```
+
+The value of attributes and some xml elements is extracted and put into the struct.
+In the end, everything is put into one struct that hold the whole file content:
+
+```cpp
+struct file
+{
+    string schema_version;
+    string file_name;
+    string superior_standard_version;
+    source_document_information_struct source_document_information;
+
+    vector<attribute_type_lib> attribute_type_libs;
+    vector<system_unit_class_lib> system_unit_class_libs;
+    vector<role_class_lib> role_class_libs;
+    vector<interface_class_lib> interface_class_libs;
+    vector<instance_hierarchy> instance_hierarchies;
+};
+```
+
+This will be returned by the function
+
+```cpp
+file load_file(const string& path)
+```
+and can be used in the core library to configure the servers
 
 # <a name="7"></a> 7. Module Test
 DEMO
