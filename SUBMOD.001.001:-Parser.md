@@ -46,6 +46,8 @@ DEMO
 So it is necessary that the parsing work correctly. This means a configuration file with structure will be parsed correct into the right format, without bugs or something like that. If the file does have an wrong structure it musst be recoginzed, logged and most important not load into the server.
 
 # <a name="6"></a> 6. Implementation
+The following will show exemplary the implementation of parser for selected xml nodes. All other xml nodes are parsed with the same logic. So they won´t be shown in more detail in this documentation.
+
 In order to extract the properties for the server from the configuration file, it needs to be parsed.
 Every xml element has its own C++ struct, where all attributes and child nodes are hold.
 
