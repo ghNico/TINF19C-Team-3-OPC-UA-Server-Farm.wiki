@@ -53,7 +53,7 @@ So from the users perspective, the module is supposed to:
 
 This module implements the following requirements: LF20, LF30, LF40, LF50.
 
-According to LF20 the configuration files should be checked for validity. It should be checked if the node structure in the configuration AML file is validity. So in other words it should be checked if the configuration file is readable. This is handled in the submodule parser.
+According to LF20 the configuration files should be checked for validity. This means that it should be checked if the node structure in the configuration AML file is valid. This is handled in the submodule parser.
 
 If the configuration file passed the file validation the server should be configurable with this file, like described in LF30. So the Parser give the properties for configuration to the submodul server host.
 
