@@ -77,6 +77,45 @@ struct instance_hierarchy
 
 All basic information like the version, name, etc. is put in the header. Almost every xml node could have this information, therefore it is present in most of the structs. All internal elements are present in the vector.
 
+This is some sample xml code for an internal element:
+
+```xml
+<InternalElement Name="Rob1" ID="252fa13c-3512-434d-acc2-c871bbe85956" RefBaseSystemUnitPath="SystemUnitClassLib/NewRobot">
+    <Attribute Name="Test_Attribute0" AttributeDataType="xs:string" />
+    <Attribute Name="Test_Attribute1" AttributeDataType="xs:string" />
+    <ExternalInterface Name="PowerSupply" ID="711016ad-6ffb-4b94-9734-77a278626b2c" RefBaseClassPath="Test_InterfaceClassLib/PowerSupply" />
+    <InternalElement Name="Arm" ID="590c0c89-bc14-4d47-8ca6-9e46e90a0b91">
+        <InternalElement Name="Sensor" ID="2e8ee42a-eeb6-4319-8d66-2366dacf532c">
+            <RoleRequirements RefBaseRoleClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole" />
+        </InternalElement>
+        <RoleRequirements RefBaseRoleClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole" />
+    </InternalElement>
+    <InternalElement Name="Hand" ID="dcc09325-72f9-48d8-8ca5-32b48b259ee9">
+         <InternalElement Name="Sensor" ID="380c7d6c-4eed-4342-9253-81dd850518fd">
+             <RoleRequirements RefBaseRoleClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole" />
+         </InternalElement>
+         <RoleRequirements RefBaseRoleClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole" />
+    </InternalElement>
+    <RoleRequirements RefBaseRoleClassPath="Test_RoleClassLib/BasicRobot" />
+</InternalElement>
+```
+
+And the corresponding struct:
+
+```cpp
+struct internal_element
+{
+    header_struct header;
+
+    vector<supported_role_class> supported_role_classes;
+    vector<internal_link> internal_links;
+    vector<role_requirement> role_requirements;
+
+    vector<attribute> attributes;
+    vector<external_interface> external_interfaces;
+    vector<internal_element> internal_elements;
+}
+```
 
 
 # <a name="7"></a> 7. Module Test
