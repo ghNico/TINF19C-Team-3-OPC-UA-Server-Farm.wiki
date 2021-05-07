@@ -22,9 +22,17 @@ The Module Documentation (MOD) describes the architecture, the interfaces and th
 
 
 # <a name="2"></a> 2. Definitions
-AML
-node
-C++ 
+**AML** Automation Markup Language
+
+**XML** Extensible Markup Language
+
+**SAS** System Architecture Specification
+
+**SRS** System Requirements Specification
+
+**STP** System Test Plan
+
+**STR** System Test Report
 
 # <a name="3"></a> 3. Module Requirements
 
