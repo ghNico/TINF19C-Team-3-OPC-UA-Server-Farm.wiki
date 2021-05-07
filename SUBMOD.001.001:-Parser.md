@@ -29,7 +29,7 @@ C++
 ## <a name="3-1"></a> 3.1 User View
 The parser is a very important part of the system because its duty is the actual parsing of the AML configuration File. It is part of the "Core Library" module.
 
-The parser must be able to parse AML files. The nodes and childnodes are parsed into objects and child objects. Some attributes of these objects are the required properties for server configuration. For example the value of an attribute node. Its main functionality is to get all relevant properties or informations from the AML configuration file and check if the files syntax is valid.
+The parser must be able to parse AML files. The nodes and childnodes are parsed into objects and child objects. Some attributes of these objects are the required properties for server configuration. For example the value of an attribute node. Its main functionality is to parse the AML configuration file and check if the files syntax is valid.
 
 So from the users perspective, the module is supposed to:
 
@@ -47,25 +47,26 @@ The LF20 requirement describe that the AML configuration file is checked for val
 According to LF30 the server shall be configured according to the specified configuration file. To do that the file must be parsed in a format, the server can work with. The parser module does that. It parse the AML nodes and childnodes into objects and child objects. The other aspects of the Product Requirement is not handled by the Parser module.
 
 ## <a name="3-1"></a> 3.3 Module Context
-The Parser is one of the most important modules of the system because it is responsible to parse the properties to configurate the server. It is part of the "Core Library", so natural it works together with the "Server Host" and the "Core Library" but it also works together with the "Logger" and "User Interface" module, at least partly. 
-The Parser gets the AML configuration file to be parsed indirectly from the User Interface, parse it and then transmit the data with the help of the "Core Library" to the "Server Host". During the parsing it trasmit logging data to the "Logger", e.g. if the parsing was successfull or failed. The trigger to start the parsing is given from the User Interface.
+The Parser is one of the most important modules of the system because it is responsible to parse the properties to configurate the server. It is part of the "Core Library", so natural it works together with the "Server Host" and the "Core Library".
+The Parser gets the AML configuration file to be parsed from the "Core Library", parse it and then transmit the data with also the help of the "Core Library" to the "Server Host". During the parsing it trasmit logging data via "Core Library" to the "Logger", e.g. if the parsing was successfull or failed. The trigger to start the parsing is given from the "Core Library".
 
 
 # <a name="4"></a> 4. Analysis
-DEMO
+The first and main step is to start the parsing process
 
+DEMO
 
 # <a name="5"></a> 5. Design
 This module is designed to parse a given AML File into objects. Therefore, it is parsed with C++ struct into objects and child objects. 
 
-In order to start the parsing process the User Interface must trigger it. Therefore, they call the "DEMO" function of this parsing module.
+In order to start the parsing process the "Core Libray" must trigger it. Therefore, they call the "DEMO" function of this parsing module.
 
 After triggering the parsing the call structure is as follows: DEMO
 
 All these steps are functions that will be implemented in the parser.
 
 ## <a name="5-1"></a> 5.1 Risks
-So it is necessary that the parsing work correctly. This means a configuration file with structure will be parsed correct into the right format, without bugs or something like that. If the file does have an wrong structure it musst be recoginzed, logged and most important not load into the server.
+As already mentioned this module is one of the most important modules of the entire system, so handling its risks is very important. If the parsing fails, the main purpose of the software is in danger. So when the parsing process is not able to complete the error must be logged very accurate so that the user can adjust to the problem.
 
 # <a name="6"></a> 6. Implementation
 The following will show exemplary the implementation of parser for selected xml nodes. All other xml nodes are parsed with the same logic. So they won´t be shown in more detail in this documentation.
@@ -219,8 +220,9 @@ DEMO
 
 
 # <a name="8"></a> 8. Summary
-DEMO
+The Parser module is a very important part of the program because it is managing the parsing process. It is also a complex module because the parsing is fullfilled in many individual steps. However, the individual steps are also a strength of this module. Every function is designed to fulfill only one task and therefore can be used again.
 
+Another advantage is the flexibilty of the Parser module to other problems related to parse AML files. The parser can be used without this project to parse AML Files into objects. 
 
 # <a name="9"></a> 9. Appendix
 DEMO
