@@ -19,24 +19,57 @@ The Module Documentation (MOD) describes the architecture, the interfaces and th
 
 
 # <a name="2"></a> 2. Definitions
-DEMO
+**AML** Automation Markup Language
+
+**SAS** System Architecture Specification
+
+**SRS** System Requirements Specification
+
+**STP** System Test Plan
+
+**STR** System Test Report
 
 
 # <a name="3"></a> 3. Module Requirements
-DEMO
 
 ## <a name="3-1"></a> 3.1 User View
-DEMO
+The task of the Server Host is to handle the servers. This means to load the right properties from parsed AML configuration file, start the servers and stop the them if required. 
+
+Form the user point of view the Server Host should complete the following tasks:
+
+1. Load the right properties for configuration
+
+2. Start the servers with the configurations
+
+3. Shut down the serves if required
+
 
 ## <a name="3-2"></a> 3.2 Requirements
-DEMO
+The functional requirements mentioned in the SRS LF30 partly, LF40 and LF50 are implemented by the Server Host module.
+
+According to LF30 requriement the server shall be configured according to the specified configuration file. To do that first the file must be parsed in a format, the server can work with. This part is not handled in this module. The second part is to select the relevant properties and start the server(s) with them. This is the part of the requirement the Server Host is responsible for.
+
+The LF40 describes the starting of the server. Before the server(s) is starting the configuration (LF30) must be successfully completed.
+
+The LF50 requires implement the server shutdown after an external interrupt. A external interupt can be e.g. that the user want to shut down the server.   
+
 
 ## <a name="3-1"></a> 3.3 Module Context
-DEMO
+The Server Host is one of the most important part of the system because it is responsible to handle the servers, load the configuration for each server, start them and shut them down. It is part of the "Core Library" module, so naturally it works together with the "Parser" and the "Core Library". The Server Host call the library to get the parsed file from the "Parser Module". After starting the server(s) with the corresponding configuration, the test client can connect to them. The trigger to start this module is given from either the "Core Library".
 
 
-# <a name="4"></a> 4. Analysis
-DEMO
+
+#<a name="4"></a> 4. Analysis
+DEMO:
+- select properties from parsed file?
+
+- Load properties in the corresponding server
+
+- Start Server
+
+- Log relevant events??
+
+- Shut server down if requried 
 
 
 # <a name="5"></a> 5. Design
