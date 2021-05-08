@@ -13,6 +13,9 @@
 * [7. Module Test](#7)
 * [8. Summary](#8)
 * [9. Appendix](#9)
+    * [9.1 References](#9-1)
+    * [9.2 Code](#9-2)
+    * [9.3 Module Test Cases](#9-3)
 
 # <a name="1"></a> 1. Scope
 The Module Documentation (MOD) describes the architecture, the interfaces and the main features of the module. It also describes the module/component test including the results. It can also serve as a programming or integration manual for the module. If there are some risks related to the module itself, they shall be noted and commented within this document.
@@ -59,5 +62,17 @@ DEMO
 
 
 # <a name="9"></a> 9. Appendix
+## <a name="9-1"></a> 9.1 References
+- [SRS](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/System-Requirements-Specification)
+- [SAS](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/System-Architecture)
+- [STP](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/Systemtestplan)
+- [STR](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/Systemtestreport)
+
+
+## <a name="9-2"></a> 9.2 Code
+The source code to this module can be found: DEMO
+
+## <a name="9-3"></a> 9.3 System Test Cases
+
 DEMO
 
