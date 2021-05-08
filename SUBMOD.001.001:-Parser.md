@@ -51,7 +51,7 @@ So from the users perspective, the module is supposed to:
 
 
 ## <a name="3-2"></a> 3.2 Requirements
-The parser partly implements the requirements LF20 and LF30. 
+The parser partly implements the requirements LF20 and partly LF30. 
 
 The LF20 requirement describe that the AML configuration file is checked for validity. If errors occur, they will be logged. So before the parsing into objects can start, the file must be checked for validity. The logging is not handled by this module.
 
