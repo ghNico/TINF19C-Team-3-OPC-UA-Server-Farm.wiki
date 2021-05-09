@@ -26,21 +26,36 @@ DEMO
 
 
 # <a name="3"></a> 3. Module Requirements
-DEMO
 
 ## <a name="3-1"></a> 3.1 User View
-DEMO
+From the user point of view the GUI should complete the following tasks:
+
+1. Offer the possiblity to enter multiple AML file for the servers configuration.
+
+2. Give the user the ability to start the server farm with the selected AML configuration files.
+
+3. Informing the user about errors, successfull starting and killing of the servers via the "Logger".
+
 
 ## <a name="3-2"></a> 3.2 Requirements
-DEMO
+The functional requirements mentioned in the SRS LF10 and partly LF60 are implemented by the User Interface.
+
+According to LF10 the user should have the possibility to interact with the tool at least via a command line interface. A graphical user interface is optional. By interaction is meant that the user can select the AML configuration file and port for each server. Due to the omission of the exam it was decided to implement the optional GUI.
+
+The LF50 requirement describes that errors and events shall be logged to the user interface or in a logfile. Due to the implemention of the GUI the logs are displayed in it.  
 
 ## <a name="3-1"></a> 3.3 Module Context
-DEMO
+The module offers an interface to select multiple AML configuration files and start an virtual server farm with them. The GUI needs the file and a port for each server, that parameters are requiredby the Core Library to start the servers with the correct properties. The maximum number of servers are ten. If all the inputs are correct, it passes all informations to the "Core Library" and starts the server farm starting proces. During that process the GUI shows also the logs which have arisen form this process.
 
 
 # <a name="4"></a> 4. Analysis
-DEMO
+This module is all about providing a GUI to the user to start, monitor and shut down the server farm. For that the GUI must proviede the user with the interaction capabilities described in chapter 3.
 
+In order for the user to be able to give the required input, corresponding input options must be available. The required input results from the starting process of the server farm, the configuration files and the ports for the servers. The AML configuration file must be in the right format to be parsed successfully. If something went wrong during the process the user is able to see the logs of it in the GUI.
+
+In order to ensure that the server farm can start successfully the inputs must be valid. This is checked in the corresponding modules, not in the GUI.
+
+Furthermore, the user needs the ability to start the servers (and shut them down later) and he must be informed of any problems that occur or of the completion of the conversion.
 
 # <a name="5"></a> 5. Design
 DEMO
@@ -50,15 +65,17 @@ DEMO
 
 
 # <a name="6"></a> 6. Implementation
+Since all the required functionality was known beforehand and is described in chapter 5 the module simply implements all the listed functions.
+
 DEMO
 
 
 # <a name="7"></a> 7. Module Test
-DEMO
+See Module Test Cases chapter 9.3 for the module test.
 
 
 # <a name="8"></a> 8. Summary
-DEMO
+The module implements the requirements completely. It is sufficiently tested and deals with all errors by raising them to the caller or by using the logger module to inform the user
 
 
 # <a name="9"></a> 9. Appendix
