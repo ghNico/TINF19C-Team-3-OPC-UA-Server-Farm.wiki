@@ -38,16 +38,18 @@ The Module Documentation (MOD) describes the architecture, the interfaces and th
 # <a name="3"></a> 3. Module Requirements
 
 ## <a name="3-1"></a> 3.1 User View
-This Module is the most important Module because it handels the servers. It starts them, load the data from the selected file into the corrosponding server and shut down the servers, if requierd. So, it also contains the logic for parsing and displaying the data from the configuration files.
+This Module is the most important Module because it handels the logic of the software. It validate the AML configuration file, parse it into the right format, load the data from the parsed file into the corrosponding server, starts and runs the servers and shut them down, if requierd.
 This module contains the submodules "Parser" and "Server Host" both described in an additional module documentation. 
 
 So from the users perspective, the module is supposed to:
 
-1. Parsing the selected configuration files to the right format.
+1. Check if file is valid
 
-2. Start, update and shut down the simulated servers.
+2. Parsing the selected configuration files to the right format.
 
-3. Display the properties from configuration files in each server.
+3. Start, run and shut down the simulated servers.
+
+4. Display the properties from configuration files in each server.
 
 ## <a name="3-2"></a> 3.2 Requirements
 
@@ -63,7 +65,7 @@ If the server should be stopped or shut down like in LF50 the Server Host submod
 
 
 ## <a name="3-1"></a> 3.3 Module Context
-The Core Library is the most important module of the whole system. So all other modules work directly together with the Core Library.
+The Core Library is the most important module of the whole system because it contains the logic of the whole software. So all other modules work directly together with the Core Library.
 
 The user select a configuration file in the "User Interface". The selected file is parsed into the right format by the "Parser" and then sends the required properties from it to the "Server Host" for loading them into the server. The Core Library also uses the module “Logger” to create and write logs.
 
@@ -71,7 +73,7 @@ To communicate with the user, this module uses its submodules. For instance, the
 
 
 # <a name="4"></a> 4. Analysis
-The Core Library module needs to be able to convert a AML configuration file into the format that can be load into an OPC UA server.
+The Core Library module needs to be able to convert a AML configuration file into the format that can be load into an OPC UA server and start it.
 
 Therefore, the module contains two other modules, the "Parser" and the "Server host", as well as other important information needed for loading and display data in the server. 
 
