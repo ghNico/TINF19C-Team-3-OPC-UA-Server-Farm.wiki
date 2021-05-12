@@ -71,8 +71,9 @@ The software will implement an OPC UA Server farm, which runs on one device. The
 # <a name="2."></a>2.	Product Requirements
 The following functionalities shall be supported by the system.	
 ## <a name="2.1"></a>2.1.	/LF10/Command Line Inteface
-The User can interact with the tool via Command Line for ease of use and automatability.
-The User can specify a configuration file and a port or default settings will be used.
+The User can interact with the tool via command line for ease of use and automatability. The
+implementation of a graphical user interface (GUI) is optional. The user can specify a configuration
+file and a port or default settings will be used.
 ## <a name="2.2"></a>2.2.	/LF20/File validation
 The specified configuration file is checked for validity.
 If errors occur they will be logged.
