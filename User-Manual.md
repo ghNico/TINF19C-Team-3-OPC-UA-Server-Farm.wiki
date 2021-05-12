@@ -11,7 +11,7 @@
 * [7. Specification for AML File](#7)
 
 
-The goal of this User Manual is to guide the user through the installation of this project.
+The goal of this User Manual is to guide the user through the installation of this project. And explain the main features of it.
 
 
 # <a name="1"></a> 1. Glossar
