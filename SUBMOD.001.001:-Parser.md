@@ -180,7 +180,7 @@ vector<internal_element> get_internal_elements(pugi::xml_node node)
 }
 ```
 
-In the parent xml node (Instance Hierarchy), all Internal Elements are searched. For each element, the struct is created. Since it consists of more structs, which are also used in other parts, every struct has its own get-function. This is also needed for recustion. Because the depth is unknown, you cannot stack for loops. The termination condition is found in the for loop. If no more child Internal Elements are found, recursion comes to an end.
+In the parent xml node (Instance Hierarchy), all Internal Elements are searched. For each element, the struct is created. Since it consists of more structs, which are also used in other parts, every struct has its own get-function. This is also needed for recursion . Because the depth is unknown, you cannot stack for loops. The termination condition is found in the for loop. If no more child Internal Elements are found, recursion comes to an end.
 
 Here is the get_header function as an example
 
@@ -202,7 +202,7 @@ header_struct get_header(const pugi::xml_node node)
 ```
 
 The value of attributes and some xml elements is extracted and put into the struct.
-In the end, everything is put into one struct that hold the whole file content:
+In the end, everything is put into one struct that holds the whole file content:
 
 ```cpp
 struct file
@@ -225,7 +225,7 @@ This will be returned by the function
 ```cpp
 file load_file(const string& path)
 ```
-and can be used in the core library to configure the servers
+and can be used in the core library to configure the servers.
 
 # <a name="7"></a> 7. Module Test
 DEMO
