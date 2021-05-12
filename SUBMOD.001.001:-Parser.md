@@ -61,6 +61,8 @@ According to LF30 the server shall be configured according to the specified conf
 The Parser is one of the most important modules of the system because it is responsible to parse the properties to configurate the server. It is part of the "Core Library", so natural it works together with the "Server Host" and the "Core Library".
 The Parser gets the AML configuration file to be parsed from the "Server Host", parse it and then transmit the data back to the "Server Host". During the parsing it trasmits logging data also via "Server Host" to the "Logger", e.g. if the parsing was successfull or failed. The trigger to start the parsing is given from the "Server Host".
 
+![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/Module%20Documentation/Parser.png)
+
 
 # <a name="4"></a> 4. Analysis
 
