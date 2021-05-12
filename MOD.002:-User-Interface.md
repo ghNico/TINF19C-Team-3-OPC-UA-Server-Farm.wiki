@@ -50,18 +50,18 @@ From the user point of view the GUI should complete the following tasks:
 ## <a name="3-2"></a> 3.2 Requirements
 The functional requirements mentioned in the SRS LF10 and partly LF60 are implemented by the User Interface.
 
-According to LF10 the user should have the possibility to interact with the tool at least via a command line interface. A graphical user interface is optional. By interaction is meant that the user can select the AML configuration file and port for each server. Due to the omission of the exam it was decided to implement the optional GUI.
+According to LF10 the user should have the possibility to interact with the tool at least via a command line interface. A graphical user interface is optional. By interaction is meant that the user can select the AML configuration file for each server. Due to the omission of the exam it was decided to implement the optional GUI.
 
 The LF50 requirement describes that errors and events shall be logged to the user interface or in a logfile. Due to the implemention of the GUI the logs are only displayed in it.  
 
 ## <a name="3-1"></a> 3.3 Module Context
-The module offers an interface to select multiple AML configuration files and start an virtual server farm with them. The GUI needs the file and a port for each server, that parameters are requiredby the Core Library to start the servers with the correct properties. The maximum number of servers are ten. If all the inputs are correct (it must be an .aml file), it passes all informations to the "Server Host" and starts the server farm starting process. During that process the GUI shows also the logs which have arisen form this process.
+The module offers an interface to select multiple AML configuration files and start an virtual server farm with them. The GUI needs the file for each server, that parameters are requiredby the Core Library to start the servers with the correct properties. The maximum number of servers are ten. If all the inputs are correct (it must be an .aml file), it passes all informations to the "Server Host" and starts the server farm starting process. During that process the GUI shows also the logs which have arisen form this process.
 
 
 # <a name="4"></a> 4. Analysis
 This module is all about providing a GUI to the user to start, monitor and shut down the server farm. For that the GUI must proviede the user with the interaction capabilities described in chapter 3.
 
-In order for the user to be able to give the required input, corresponding input options must be available. The required input results from the starting process of the server farm, the configuration files and the ports for the servers. The AML configuration file must be an .aml file. If something went wrong during the process the user is able to see the logs of it in the GUI.
+In order for the user to be able to give the required input, corresponding input options must be available. The required input results from the starting process of the server farm, the configuration files for the servers. The AML configuration file must be an .aml file. If something went wrong during the process the user is able to see the logs of it in the GUI.
 
 In order to ensure that the server farm can start successfully the inputs must be valid. This is checked in the corresponding modules, not in the GUI.
 
