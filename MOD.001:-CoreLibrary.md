@@ -38,8 +38,7 @@ The Module Documentation (MOD) describes the architecture, the interfaces and th
 # <a name="3"></a> 3. Module Requirements
 
 ## <a name="3-1"></a> 3.1 User View
-This Module is the most important Module because it handels the logic of the software. It validate the AML configuration file, parse it into the right format, load the data from the parsed file into the corrosponding server, starts and runs the servers and shut them down, if requierd.
-This module contains the submodules "Parser" and "Server Host" both described in an additional module documentation. 
+This Module is the most important Module because it handels the logic of the software. It validate the AML configuration file, parse it into the right format, load the data from the parsed file into the corrosponding server, starts and runs the servers and shut them down, if requierd. It can start maximum 10 Servers. This module contains the submodules "Parser" and "Server Host" both described in an additional module documentation. 
 
 So from the users perspective, the module is supposed to:
 
@@ -57,7 +56,7 @@ This module implements the following requirements: LF20, LF30, LF40, LF50.
 
 According to LF20 the configuration files should be checked for validity. This means that it should be checked if the node structure in the configuration AML file is valid. This is handled in the submodule parser.
 
-If the configuration file passed the file validation the server should be configurable with this file, like described in LF30. So the Parser give the properties for configuration to the submodul server host.
+If the configuration file passed the file validation the server should be configurable with this file, like described in LF30. So the Parser give the parsed file for configuration to the submodul server host.
 
 LF40 is handled by the submodule Server Host. It starts the server and load the corresponding properties from the configuration file into the server.
 
@@ -67,7 +66,7 @@ If the server should be stopped or shut down like in LF50 the Server Host submod
 ## <a name="3-1"></a> 3.3 Module Context
 The Core Library is the most important module of the whole system because it contains the logic of the whole software. So all other modules work directly together with the Core Library.
 
-The user select a configuration file in the "User Interface". The selected file is parsed into the right format by the "Parser" and then sends the required properties from it to the "Server Host" for loading them into the server. The Core Library also uses the module “Logger” to create and write logs.
+The user select a configuration file in the "User Interface". The selected file is given to the "Server Host" which forward it to the Parser how parse it into the right format and then sends the required properties from it to the "Server Host" for loading them into the server. The Core Library also uses the module “Logger” to create and write logs.
 
 To communicate with the user, this module uses its submodules. For instance, the "Server Host" to load the properties in the server, which can be seen with the test client.
 
