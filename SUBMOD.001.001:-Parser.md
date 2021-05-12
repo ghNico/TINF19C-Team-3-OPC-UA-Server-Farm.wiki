@@ -53,13 +53,13 @@ So from the users perspective, the module is supposed to:
 ## <a name="3-2"></a> 3.2 Requirements
 The parser partly implements the requirements LF20 and partly LF30. 
 
-The LF20 requirement describe that the AML configuration file is checked for validity. If errors occur, they will be logged. So before the parsing into objects can start, the file must be checked for validity. The logging is not handled by this module.
+The LF20 requirement describe that the AML configuration file is checked for validity. If errors occur, they will be logged. So the parser trys to parse the file. If an error occurs the parsing process is canceled, if not the parsed file is given to the "Server Host" module. The logging is not handled by this module.
 
 According to LF30 the server shall be configured according to the specified configuration file. To do that the file must be parsed in a format, the server can work with. The parser module does that. It parse the AML nodes and childnodes into objects and child objects. The other aspects of the Product Requirement is not handled by the Parser module.
 
 ## <a name="3-1"></a> 3.3 Module Context
 The Parser is one of the most important modules of the system because it is responsible to parse the properties to configurate the server. It is part of the "Core Library", so natural it works together with the "Server Host" and the "Core Library".
-The Parser gets the AML configuration file to be parsed from the "Core Library", parse it and then transmit the data with also the help of the "Core Library" to the "Server Host". During the parsing it trasmit logging data via "Core Library" to the "Logger", e.g. if the parsing was successfull or failed. The trigger to start the parsing is given from the "Core Library".
+The Parser gets the AML configuration file to be parsed from the "Server Host", parse it and then transmit the data back to the "Server Host". During the parsing it trasmit logging data also via "Server Host" to the "Logger", e.g. if the parsing was successfull or failed. The trigger to start the parsing is given from the "Server Host".
 
 
 # <a name="4"></a> 4. Analysis
@@ -70,7 +70,7 @@ DEMO
 # <a name="5"></a> 5. Design
 This module is designed to parse a given AML File into objects. Therefore, it is parsed with C++ struct into objects and child objects. 
 
-In order to start the parsing process the "Core Libray" must trigger it. Therefore, they call the "DEMO" function of this parsing module.
+In order to start the parsing process the "Server Host" must trigger it. Therefore, they call the "DEMO" function of this parsing module.
 
 After triggering the parsing the call structure is as follows: DEMO
 
