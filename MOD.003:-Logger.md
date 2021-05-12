@@ -54,6 +54,8 @@ The Logging module is linked with the requirements described in LF60. It states 
 ## <a name="3-1"></a> 3.3 Module Context
 The Logging module interacts with most of the other modules. It is called every time an error occurs, a warning must be displayed or information about the program sequence should be logged.
 
+![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/Module%20Documentation/Logger.png)
+
 
 # <a name="4"></a> 4. Analysis
 This module deals with warnings, error messages and logging information about the program. This information shall be understandable to users and developers and should be displayed in the GUI.
