@@ -57,6 +57,8 @@ The LF50 requirement describes that errors and events shall be logged to the use
 ## <a name="3-1"></a> 3.3 Module Context
 The module offers an interface to select multiple AML configuration files and start an virtual server farm with them. The GUI needs the file for each server, that parameters are requiredby the Core Library to start the servers with the correct properties. The maximum number of servers are ten. If all the inputs are correct (it must be an .aml file), it passes all informations to the "Server Host" and starts the server farm starting process. During that process the GUI shows also the logs which have arisen form this process.
 
+![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/Module%20Documentation/UI.png)
+
 
 # <a name="4"></a> 4. Analysis
 This module is all about providing a GUI to the user to start, monitor and shut down the server farm. For that the GUI must proviede the user with the interaction capabilities described in chapter 3.
