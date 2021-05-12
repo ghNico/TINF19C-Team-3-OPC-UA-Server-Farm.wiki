@@ -22,24 +22,41 @@ The Module Documentation (MOD) describes the architecture, the interfaces and th
 
 
 # <a name="2"></a> 2. Definitions
-DEMO
+**AML** Automation Markup Language
+
+**GUI** Graphical User Interface
+
+**SAS** System Architecture Specification
+
+**SRS** System Requirements Specification
+
+**STP** System Test Plan
+
+**STR** System Test Report
 
 
 # <a name="3"></a> 3. Module Requirements
-DEMO
 
 ## <a name="3-1"></a> 3.1 User View
-DEMO
+From the user point of view the Logger module should implement the following aspects:
+
+1. Log informations, warnings and error messages regarding the selection of the AML configuration files.
+
+2. Log informations, warnings and error messages regarding the parsing process.
+
+3. Log informations, warnings and error messages regarding the starting, running and shuting down of the server farm.
+
+4. Providing a logging interface in the "User Interface"
 
 ## <a name="3-2"></a> 3.2 Requirements
-DEMO
+The Logging module is linked with the requirements described in LF60. It states that the module requires to set up a possibility to provide the user with error and event information via the command line or in a logfile. Due to the implementation of an GUI in the "User Interface" module the logs are displayed just in it. Therefore the GUI need to be able to display this informations.
 
 ## <a name="3-1"></a> 3.3 Module Context
-DEMO
+The Logging module interacts with most of the other modules. It is called every time an error occurs, a warning must be displayed or information about the program sequence should be logged.
 
 
 # <a name="4"></a> 4. Analysis
-DEMO
+This module deals with warnings, error messages and logging information about the program. This information shall be understandable to users and developers and should be displayed in the GUI.
 
 
 # <a name="5"></a> 5. Design
@@ -58,7 +75,7 @@ DEMO
 
 
 # <a name="8"></a> 8. Summary
-DEMO
+The module implements the requirements completely. If an error during the logging process occurs, no information can be shown to the user, because this module is responsible for error documentation. However this module implements a state-of-the-art logging mechanism for desktop environments and therefore no enhancements are currently needed.
 
 
 # <a name="9"></a> 9. Appendix
