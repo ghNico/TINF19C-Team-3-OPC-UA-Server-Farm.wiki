@@ -70,6 +70,7 @@ The user select a configuration file in the "User Interface". The selected file 
 
 To communicate with the user, this module uses its submodules. For instance, the "Server Host" to load the properties in the server, which can be seen with the test client.
 
+![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/Module%20Documentation/Core%20Library.png)
 
 # <a name="4"></a> 4. Analysis
 The Core Library module needs to be able to convert a AML configuration file into the format that can be load into an OPC UA server and start it.
