@@ -153,8 +153,8 @@ Important information as well as errors will be logged into a separate file and 
 ## <a name="6.8"></a>6.8. Internationalisation	
 Everything (code and UI) will be available in English. We will try to avoid complex wording; therefore, most people won’t have to deal with a language barrier.
 ## <a name="6.9"></a>6.9. Testability
-The code will be covered by unit tests for each module.
 To test the whole system working together, we will design a test plan for testmanger. It will be a manual test.
+No Unit Tests will be implemented because a team member left the team.
 	
 ## <a name="6.10"></a>6.10. Availability	
 The program and source code are available on GitHub and therefore accessible for everyone.
