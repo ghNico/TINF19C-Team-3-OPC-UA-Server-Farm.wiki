@@ -65,7 +65,7 @@ The LF50 requires implement the server shutdown after an external interrupt. A e
 The Server Host is one of the most important part of the system because it is responsible to handle the servers, load the configuration for each server, start them and shut them down. It also give the "Parser" the configuration file and send the logs to the corresponding module.
 It is part of the "Core Library" module, so naturally it works together with the "Parser". The Server Host get the unparsed AML configuration file form the "User Interface" and give it to the "Parser". After the parsing process it get the parsed file back. When the starting process of server(s) with the corresponding configuration was successfull, the test client can connect to them. The trigger to start this module is given from either the "Core Library".
 
-
+![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/Module%20Documentation/Server%20Host.png)
 
 # <a name="4"></a> 4. Analysis
 
