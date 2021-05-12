@@ -6,8 +6,9 @@
     * [3.1 Installing open62541 library on Linux](#3-1)
     * [3.2 DEMO](#3-2)
 * [4. Starting Server Farm](#4)
-* [5. Load AML File in Server](#5)
-* [6. Specification for AML File](#6)
+* [5. Shut down Server Farm](#5)
+* [6. Logs](#6)
+* [7. Specification for AML File](#7)
 
 
 The goal of this User Manual is to guide the user through the installation of this project.
@@ -98,11 +99,18 @@ DEMO
 
 ## <a name="4"></a> 4. Starting Server Farm
 DEMO
+_Screenshots mit kurzer Schritt für Schritt Anleitung_
+## <a name="5"></a> 5. Shut down Server Farm
+_Screenshots mit kurzer Schritt für Schritt Anleitung_
 
-## <a name="5"></a> 5. Load AML File in Server
-DEMO
+## <a name="6"></a> 6. Logs
+This chapter contains a selected number of logs with informations about them:
 
-## <a name="6"></a> 6. Specification for AML File
+* DEMO
+
+* DEMO
+
+## <a name="7"></a> 7. Specification for AML File
 DEMO
 
 
