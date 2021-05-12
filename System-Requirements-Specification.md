@@ -73,12 +73,12 @@ The following functionalities shall be supported by the system.
 ## <a name="2.1"></a>2.1.	/LF10/Command Line Inteface
 The User can interact with the tool via command line for ease of use and automatability. The
 implementation of a graphical user interface (GUI) is optional. The user can specify a configuration
-file and a port or default settings will be used.
+file.
 ## <a name="2.2"></a>2.2.	/LF20/File validation
 The specified configuration file is checked for validity.
 If errors occur they will be logged.
 ## <a name="2.3"></a>2.3.	/LF30/Server configuration
-The Server shall be configured according to the specified configuration file and port.
+The Server shall be configured according to the specified configuration file.
 ## <a name="2.4"></a>2.4.	/LF40/Server startup
 The server starts after the configuration finished successfully.
 ## <a name="2.5"></a> 2.5.	/LF50/Server shutdown
