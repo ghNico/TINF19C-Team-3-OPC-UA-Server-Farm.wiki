@@ -24,8 +24,6 @@ The Module Documentation (MOD) describes the architecture, the interfaces and th
 # <a name="2"></a> 2. Definitions
 **AML** Automation Markup Language
 
-**GUI** Graphical User Interface
-
 **SAS** System Architecture Specification
 
 **SRS** System Requirements Specification
@@ -46,10 +44,11 @@ From the user point of view the Logger module should implement the following asp
 
 3. Log informations, warnings and error messages regarding the starting, running and shuting down of the server farm.
 
-4. Providing a logging interface in the "User Interface"
+4. Providing a Logfile where all the logs are written in
 
 ## <a name="3-2"></a> 3.2 Requirements
-The Logging module is linked with the requirements described in LF60. It states that the module requires to set up a possibility to provide the user with error and event information via the command line or in a logfile. Due to the implementation of an GUI in the "User Interface" module the logs are displayed just in it. Therefore the GUI need to be able to display this informations.
+The Logging module is linked with the requirements described in LF60. It states that the module requires to set up a possibility to provide the user with error and event information via the command line or in a logfile. The Logger writes all logs in a logfile. 
+Due to the implementation of an GUI in the "User Interface" module the logs are displayed just in it. Therefore the GUI need to be able to display this informations.
 
 ## <a name="3-1"></a> 3.3 Module Context
 The Logging module interacts with most of the other modules. It is called every time an error occurs, a warning must be displayed or information about the program sequence should be logged.
