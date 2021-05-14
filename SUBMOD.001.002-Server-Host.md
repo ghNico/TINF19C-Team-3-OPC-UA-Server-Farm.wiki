@@ -17,6 +17,8 @@
     * [9.2 Code](#9-2)
     * [9.3 Module Test Cases](#9-3)
 
+This module documentation is written by [Niklas Huber](https://github.com/Detil12340) and developed and implemented by [Nico Fischer](https://github.com/ghNico) and [Philipp Förster](https://github.com/PhilippFoerster).
+
 # <a name="1"></a> 1. Scope
 The Module Documentation (MOD) describes the architecture, the interfaces and the main features of the module. It also describes the module/component test including the results. It can also serve as a programming or integration manual for the module. If there are some risks related to the module itself, they shall be noted and commented within this document.
 
