@@ -12,6 +12,7 @@
 
 
 The goal of this User Manual is to guide the user through the installation of this project. And explain the main features of it.
+It is written by [Niklas Huber](https://github.com/Detil12340) and ....
 
 
 # <a name="1"></a> 1. Glossar
