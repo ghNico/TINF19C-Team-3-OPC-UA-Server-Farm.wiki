@@ -84,7 +84,7 @@ The server starts after the configuration finished successfully.
 ## <a name="2.5"></a> 2.5.	/LF50/Server shutdown
 The server stopps after external interupt.
 ## <a name="2.6"></a>2.6. /LF60/Logging
-Errors and Events shall be logged to the command line interface or the GUI.
+Errors and Events shall be logged to the command line interface or in a logfile.
 
 # <a name="3."></a>3.	Product Data	
 ## <a name="3.1"></a>3.1	/LD10/Configuration File in CAEX 3.0	
