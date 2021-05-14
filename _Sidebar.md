@@ -7,6 +7,7 @@
         * [SUBMOD.001.002: Server Host](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/SUBMOD.001.002-Server-Host)
     * [MOD.002: User Interface](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/MOD.002:-User-Interface)
     * [MOD.003: Logger](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/MOD.003:-Logger)
+    * [MOD.004: Graphical User Interface](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/MOD.004:-Graphical-User-Interface)
 * [Systemtestplan](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/Systemtestplan)
 * [Systemtestreport](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/Systemtestreport)
 * [User Manual](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/User-Manual)
