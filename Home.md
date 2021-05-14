@@ -3,8 +3,17 @@
 ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/Logo.PNG)
 
 
-The whole wiki is written and developed by Niclas Hörber, Nico Fischer, Daniel Zichler, Philipp Förster and Niklas Huber.
-It contains the documentation of developing this project and an user manual. 
+This project is developed as a student project by
+
+  1. Project Manager [Niclas Hörber](https://github.com/NiclasHoerber)
+  2. Product Manager ~~[Kay Knöpfle](https://github.com/Joystick01) and~~ [Philipp Förster](https://github.com/PhilippFoerster)
+  3. System Architect [Nico Fischer](https://github.com/ghNico)
+  4. Test Manager [Daniel Zichler](https://github.com/Clawset)
+  5. Technical Editor [Niklas Huber](https://github.com/Detil12340)
+
+at [Baden-Wuerttemberg Cooperative State University (DHBW) Stuttgart](https://www.dhbw-stuttgart.de/home/) under supervision of [Markus Rentschler](http://wwwlehre.dhbw-stuttgart.de/~rentschler/) and Christian Holder.
+
+This Project is only distributed via [Github](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm)
 
 ## The goals of this project
 The goal of this project is to develop a server farm which supports the testing of OPC UA clients. The server farm should provide multiple virtual OPC UA server via network. These virtual OPC UA server profiles should be parameterizable via an AutomationML configuration file (in CAEX 3.0).  
