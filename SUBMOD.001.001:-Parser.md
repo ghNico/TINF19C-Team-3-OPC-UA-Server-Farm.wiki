@@ -17,7 +17,7 @@
     * [9.2 Code](#9-2)
     * [9.3 Module Test Cases](#9-3)
 
-This module documentation is written, developed and implemented by [Niklas Huber](https://github.com/Detil12340) and [Philipp Förster](https://github.com/PhilippFoerster).
+This module documentation is written by [Niklas Huber](https://github.com/Detil12340) and [Philipp Förster](https://github.com/PhilippFoerster). They also developed and implemented the module.
 
 
 # <a name="1"></a> 1. Scope
@@ -71,7 +71,7 @@ The Parser gets the AML configuration file to be parsed from the "Server Host", 
 
 The first step is the file format analysis where the Parser needs to check if the given file is .aml. So, the module accepts just an .aml file.
 
-The next stp is also the main feature, where the module is parsing the AML configuration file.
+The next step is also the main feature, where the module is parsing the AML configuration file.
 
 # <a name="5"></a> 5. Design
 This module is designed to parse a given AML File into objects. Therefore, it is parsed with C++ structs into objects and child objects. 
