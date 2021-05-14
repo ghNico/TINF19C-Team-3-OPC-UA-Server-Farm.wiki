@@ -18,9 +18,7 @@
 This module documentation is written by [Niklas Huber](https://github.com/Detil12340) and [Niclas Hörber](https://github.com/NiclasHoerber). It is developed and implemented by [Niclas Hörber](https://github.com/NiclasHoerber).
 
 # <a name="1"></a> 1. Scope
-The Module Documentation (MOD) describes the architecture, the interfaces and the main features of the module. It describe no tests because this module is not implemented in the software. 
-
- It can also serve as a programming or integration manual for the module. If there are some risks related to the module itself, they shall be noted and commented within this document.
+The Module Documentation (MOD) describes the architecture, the interfaces and the main features of the module. It describe no tests because this module is not implemented in the software. Due to a migration problem from Windows to Linux with this module, a command line user interface was implemented instead of the GUI. For completeness, the unimplemented GUI is described in this module documentation. If there are some risks related to the module itself, they shall be noted and commented within this document.
 
 
 # <a name="2"></a> 2. Definitions
@@ -53,7 +51,7 @@ According to LF10 the user should have the possibility to interact with the tool
 The LF50 requirement describes that errors and events shall be logged to the user interface or in a logfile. Due to the implemention of the GUI the logs are only displayed in it.  
 
 ## <a name="3-1"></a> 3.3 Module Context
-The module offers an interface to select multiple AML configuration files and start an virtual server farm with them. The GUI needs the file for each server, that parameters are requiredby the Core Library to start the servers with the correct properties. The maximum number of servers are ten. If all the inputs are correct (it must be an .aml file), it passes all informations to the "Server Host" and starts the server farm starting process. During that process the GUI shows also the logs which have arisen form this process.
+The module offers an interface to select multiple AML configuration files and start an virtual server farm with them (if the module would be implemented). The GUI needs the file for each server, that parameters are requiredby the Core Library to start the servers with the correct properties. The maximum number of servers are ten. If all the inputs are correct (it must be an .aml file), it passes all informations to the "Server Host" and starts the server farm starting process. During that process the GUI shows also the logs which have arisen form this process.
 
 ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/Module%20Documentation/UI.png)
 
@@ -80,25 +78,16 @@ Since all the required functionality was known beforehand and is described in ch
 DEMO
 
 
-# <a name="7"></a> 7. Module Test
-See Module Test Cases chapter 9.3 for the module test.
-
-
 # <a name="8"></a> 8. Summary
-The module implements the requirements completely. It is sufficiently tested and deals with all errors by raising them to the caller or by using the logger module to inform the user
+The module would implements the requirements completely, but it is not implemented in the final product (as already mentioned).
 
 
 # <a name="9"></a> 9. Appendix
 ## <a name="9-1"></a> 9.1 References
 - [SRS](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/System-Requirements-Specification)
 - [SAS](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/System-Architecture)
-- [STP](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/Systemtestplan)
-- [STR](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/Systemtestreport)
 
 
 ## <a name="9-2"></a> 9.2 Code
 The source code to this module can be found: DEMO
 
-## <a name="9-3"></a> 9.3 System Test Cases
-
-DEMO
