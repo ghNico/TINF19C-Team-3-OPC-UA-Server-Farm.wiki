@@ -10,17 +10,17 @@
 * [5. Design](#5)
     * [5.1 Risks](#5-1)
 * [6. Implementation](#6)
-* [7. Module Test](#7)
 * [8. Summary](#8)
 * [9. Appendix](#9)
     * [9.1 References](#9-1)
     * [9.2 Code](#9-2)
-    * [9.3 Module Test Cases](#9-3)
 
 This module documentation is written by [Niklas Huber](https://github.com/Detil12340) and [Niclas Hörber](https://github.com/NiclasHoerber). It is developed and implemented by [Niclas Hörber](https://github.com/NiclasHoerber).
 
 # <a name="1"></a> 1. Scope
-The Module Documentation (MOD) describes the architecture, the interfaces and the main features of the module. It also describes the module/component test including the results. It can also serve as a programming or integration manual for the module. If there are some risks related to the module itself, they shall be noted and commented within this document.
+The Module Documentation (MOD) describes the architecture, the interfaces and the main features of the module. It describe no tests because this module is not implemented in the software. 
+
+ It can also serve as a programming or integration manual for the module. If there are some risks related to the module itself, they shall be noted and commented within this document.
 
 
 # <a name="2"></a> 2. Definitions
@@ -31,10 +31,6 @@ The Module Documentation (MOD) describes the architecture, the interfaces and th
 **SAS** System Architecture Specification
 
 **SRS** System Requirements Specification
-
-**STP** System Test Plan
-
-**STR** System Test Report
 
 
 # <a name="3"></a> 3. Module Requirements
