@@ -67,7 +67,7 @@ Furthermore, the user needs the ability to start the servers (and shut them down
 
 # <a name="5"></a> 5. Design
 First, the entire design for the GUI was created in Adobe XD to provide a userfriendly interaction.
-This first Prototype can be downloaded here: [Prototype (Adobe XD)](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/02c1c981bec84fd2fa3e3dfc84827e2b3450c032/Grafische%20Oberfl%C3%A4che/OPC_UA_DesignEntwurf.xd)
+This first Prototype can be downloaded here: [Prototype (Adobe XD)](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/56d8743b95b42ffbec5bf19e70e890c7f3ad228b/SOURCE/MOD_004_Graphical_User_Interface/OPC_UA_DesignEntwurf.xd)
 
 All required functionalities of this module can be provided in a single window, which is seperated into two tabs: the main tab and the logging tab. 
 
