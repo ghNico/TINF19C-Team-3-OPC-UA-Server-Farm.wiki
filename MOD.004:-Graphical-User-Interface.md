@@ -113,5 +113,5 @@ The module would implements the requirements completely, but it is not implement
 
 
 ## <a name="9-2"></a> 9.2 Code
-The source code to this module can be found: [https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/Grafische%20Oberfl%C3%A4che/OPC%20UA%20Grafische%20Oberfl%C3%A4che](Grafische Oberfläche)
+The source code to this module can be found: [Graphical_User_Interface](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/SOURCE/MOD_004_Graphical_User_Interface)
 
