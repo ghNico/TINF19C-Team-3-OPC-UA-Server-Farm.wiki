@@ -233,7 +233,7 @@ file load_file(const string& path)
 and can be used in the core library to configure the servers.
 
 # <a name="7"></a> 7. Module Test
-The system tests cover the whole functionality of this program contain tests to guarantee the correct function of this module as well. The system test plan provides more information about these tests.
+The system tests cover the whole functionality of this program contain tests to guarantee the correct function of this module as well. The system test plan or chapter 9.3 provides more information about these tests.
 
 
 # <a name="8"></a> 8. Summary
