@@ -66,7 +66,29 @@ In order to ensure that the server farm can start successfully the inputs must b
 Furthermore, the user needs the ability to start the servers (and shut them down later) and he must be informed of any problems that occur or of the completion of the conversion.
 
 # <a name="5"></a> 5. Design
-DEMO
+First, the entire design for the GUI was created in Adobe XD to provide a userfriendly interaction.
+This first Prototype can be downloaded here: [Prototype (Adobe XD)](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/02c1c981bec84fd2fa3e3dfc84827e2b3450c032/Grafische%20Oberfl%C3%A4che/OPC_UA_DesignEntwurf.xd)
+
+All required functionalities of this module can be provided in a single window, which is seperated into two tabs: the main tab and the logging tab. 
+
+On the main tabyou can add up to 10 AML files via the "AddFile" button. The application automatically checks if the selected files is an AML File and warns the user if he tries to select a file which is not an AML file. All loaded files are also shown on the main page. 
+If the user wants to reset the loaded files he can use another button on the right site, which looks like a trash can.
+After the User has loaded all the AML files he want to use, he can start the Service using the "Start Service" button in the top center of the application.
+
+On the logging tab all functions are logged so the user can see what the application is doing. Also here he can see all Errors and warnings of the running service.
+
+This window is implemented in the class called "MainWindow".
+
+DEMO-BILD
+
+In order to guarantee these functionalities, the following functions and event handler must be implemented:
+* "AddFile_Click": An event handler that is triggered when the button for adding files is pressed. In this event handler the Open-FileDialog is opened to select the input file. If a valid selection is made, the selected path is written into the list of all loaded files.
+* "BtnResetFile_Click": An event handler that is triggered when the button for reseting all selected files is pressed. In this event handler the list of all loaded files is set to null.
+* "updateVisualLst": A function that updates the TextBox which contains all loaded files.
+
+In addition, to make the application more beautiful, a template was made for the buttons, which rounded them off and adjusted their color. 
+For this a new style with the key "RoundCorner" was made in the App.xaml file.
+
 
 ## <a name="5-1"></a> 5.1 Risks
 DEMO
