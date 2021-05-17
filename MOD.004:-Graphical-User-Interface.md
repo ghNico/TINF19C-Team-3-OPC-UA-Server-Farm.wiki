@@ -91,13 +91,13 @@ For this a new style with the key "RoundCorner" was made in the App.xaml file.
 
 
 ## <a name="5-1"></a> 5.1 Risks
-DEMO
+Even if the GUI display is based on the .NET framework, which is maintained and tested by Microsoft, it cannot be completely excluded that the application is displayed incorrectly. If the display is incorrect, the application may no longer be usable.
 
 
 # <a name="6"></a> 6. Implementation
 Since all the required functionality was known beforehand and is described in chapter 5 the module simply implements all the listed functions.
 
-DEMO
+For that, the .Net IO functionality was used for interacting with the file system and path handling. All the functions were put on visibility private except for the “MainWindow”.
 
 
 # <a name="8"></a> 8. Summary
