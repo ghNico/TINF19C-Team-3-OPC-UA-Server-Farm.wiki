@@ -84,11 +84,11 @@ DEMO
 
 
 # <a name="7"></a> 7. Module Test
-See Module Test Cases chapter 9.3 for the module test.
+The system tests cover the whole functionality of this program contain tests to guarantee the correct function of this module as well. The system test plan or chapter 9.3 provides more information about these tests.
 
 
 # <a name="8"></a> 8. Summary
-The module implements the requirements completely. It is sufficiently tested and deals with all errors by raising them to the caller or by using the logger module to inform the user
+The module implements the requirements completely. It is sufficiently tested and deals with all errors by raising them to the caller or by using the logger module to inform the user.
 
 
 # <a name="9"></a> 9. Appendix
