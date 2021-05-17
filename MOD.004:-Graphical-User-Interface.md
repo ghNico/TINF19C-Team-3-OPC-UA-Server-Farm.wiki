@@ -79,7 +79,7 @@ On the logging tab all functions are logged so the user can see what the applica
 
 This window is implemented in the class called "MainWindow".
 
-DEMO-BILD
+![](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/1bacd1bfcf87cb8160e5743a79c36b46aafc1c08/PROJECT/Module%20Documentation/OPC_GUI_SCREEN.PNG)
 
 In order to guarantee these functionalities, the following functions and event handler must be implemented:
 * "AddFile_Click": An event handler that is triggered when the button for adding files is pressed. In this event handler the Open-FileDialog is opened to select the input file. If a valid selection is made, the selected path is written into the list of all loaded files.
