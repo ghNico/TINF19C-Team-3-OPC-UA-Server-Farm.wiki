@@ -96,7 +96,7 @@ DEMO
 
 
 # <a name="7"></a> 7. Module Test
-DEMO
+The system tests cover the whole functionality of this program contain tests to guarantee the correct function of this module as well. The system test plan provides more information about these tests.
 
 
 # <a name="8"></a> 8. Summary
