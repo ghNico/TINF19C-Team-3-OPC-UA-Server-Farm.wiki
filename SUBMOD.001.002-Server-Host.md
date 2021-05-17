@@ -71,21 +71,25 @@ It is part of the "Core Library" module, so naturally it works together with the
 
 # <a name="4"></a> 4. Analysis
 
-DEMO:
-- select properties from parsed file?
+The first step is to get the AML configuration files form the "User Interface" and transmit it to the other submodule "Parser". 
 
-- Load properties in the corresponding server
+The next two steps are the main task of this module: Select all relevant properties from the parsed files and start the servers with them.
 
-- Start Server
-
-- Log relevant events??
-
-- Shut server down if requried 
+At last the servers are shut down. 
 
 
 # <a name="5"></a> 5. Design
 DEMO:
 Prozess der angestoßen wird wenn Server Host aufgerufen wird
+
+This module is designed to give the parser files for parsing, select properties form the parsed files, start the servers with them and finally shut them down.
+
+In order to start the process the "User Interface" must trigger it. Therefore, they call the "_DEMO_" function of this module.
+
+After triggering the parsing the call structure is as follows: _DEMO_
+
+All these steps are functions that are implemented in the Server Host
+
 ## <a name="5-1"></a> 5.1 Risks
 DEMO:
 - Wrong Properties
@@ -100,10 +104,12 @@ The system tests cover the whole functionality of this program contain tests to 
 
 
 # <a name="8"></a> 8. Summary
-DEMO:
+This module implements all the necessary requirements and it is sufficiently tested. Relevant information regarding the parsing and the server starting/closing processes are logged to inform the user.
+
+_DEMO:
 - Vorteile
 - Nachteile
-- Ausblick
+- Ausblick_
 
 
 # <a name="9"></a> 9. Appendix
