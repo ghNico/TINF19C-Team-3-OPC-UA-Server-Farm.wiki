@@ -10,7 +10,7 @@
 * [5. Design](#5)
     * [5.1 Risks](#5-1)
 * [6. Implementation](#6)
-* [7. Module Test](#7)
+* [7. Module Tests](#7)
 * [8. Summary](#8)
 * [9. Appendix](#9)
     * [9.1 References](#9-1)
@@ -102,7 +102,7 @@ _evtl. allgemeine Struktur erklären?_
 
 
 # <a name="7"></a> 7. Module Test
-The system tests that cover the whole functionality of this program contain tests to guarantee the correct function of this module as well. The system test plan provides more information about these tests.
+The system tests cover the whole functionality of this program contain tests to guarantee the correct function of this module as well. The system test plan provides more information about these tests.
 
 
 # <a name="8"></a> 8. Summary
