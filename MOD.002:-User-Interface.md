@@ -44,7 +44,7 @@ The Module Documentation (MOD) describes the architecture, the interfaces and th
 ## <a name="3-1"></a> 3.1 User View
 From the user point of view the UI should complete the following tasks:
 
-1. Offer the possibility to upload a DEMO: UNENDLICH VIELE THEORETISCH AML file for the configuration of a maximum of 10 servers.
+1. Offer the possibility to upload AML files for the configuration of the same amount of servers.
 
 2. Give the user the ability to start the server farm with the selected AML configuration files.
 
@@ -62,7 +62,7 @@ The module offers an interface to select multiple AML configuration files and st
 
 
 # <a name="4"></a> 4. Analysis
-This module is all about providing a UI to the user to start, monitor and shut down the server farm. For that the UI must provide the user with the interaction capabilities described in chapter 3.
+This module is all about providing a UI to the user to start and shut down the server farm. For that the UI must provide the user with the interaction capabilities described in chapter 3.
 
 In order for the user to be able to give the required input, corresponding input options must be available. The required input results from the starting process of the server farm, the configuration files for the servers. The AML configuration file must be an .aml file. If something went wrong during the process the user is able to see the error in the logfile.
 
@@ -71,6 +71,8 @@ In order to ensure that the server farm can start successfully the inputs must b
 Furthermore, the user needs the ability to start the servers (and shut them down later) and he must be informed of any problems that occur or of the completion of the conversion.
 
 # <a name="5"></a> 5. Design
+The server 
+
 Starten der Serverfarm mit allen gewünschten AML files als parameter (1- kein hardgecodetes maximum (Portanzahl))
 OPC UA Logger zeigt sich in UI
 Shutdown via STRG + C
