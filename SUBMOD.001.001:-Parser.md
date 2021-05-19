@@ -250,7 +250,7 @@ Another advantage is the flexibilty of the Parser module to other problems relat
 
 
 ## <a name="9-2"></a> 9.2 Code
-The source code to this module can be found: DEMO
+The source code to this module can be found [here](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/SOURCE/MOD_001_Core_Library/SUBMOD_001_001_Parser).
 
 ## <a name="9-3"></a> 9.3 System Test Cases
 
