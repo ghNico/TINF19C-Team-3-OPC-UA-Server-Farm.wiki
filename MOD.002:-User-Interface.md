@@ -71,15 +71,16 @@ In order to ensure that the server farm can start successfully the inputs must b
 Furthermore, the user needs the ability to start the servers (and shut them down later) and he must be informed of any problems that occur or of the completion of the conversion.
 
 # <a name="5"></a> 5. Design
-The server 
 
-Starten der Serverfarm mit allen gewünschten AML files als parameter (1- kein hardgecodetes maximum (Portanzahl))
-OPC UA Logger zeigt sich in UI
-Shutdown via STRG + C
+This module is designed to start the server farm and shut them down. 
+
+Therefore the user needs to execute the server farm file with at least one AML configuration file as parameter. The only limitiation for the amout of configuration files are the port range. There is no hardcoded limit in this project. The "Logger" module is logging all important events that occure during that process. 
+
+It also must be possible to shut down the server farm. Therefore the user is able to shut down the complete server farm but it is not possible to shut down a induvidial server.
 
 
 ## <a name="5-1"></a> 5.1 Risks
-Wenn neues Terminal, und Serverfarm nochmal starten -> fehler da Ports belegt sind -> Fehler wird von System automatisch abgelaufen (Error Binding server socket) -> server von 1. Terminal laufen weiter
+The biggest risk is that a second server farm is started by the user. Due to that fact that a server farm is already running the ports for the second one are blocked. Normally this error is caught by the system (Error Binding Server Socket). During that process the first, already running server farm will still run without an problem.
 
 
 # <a name="6"></a> 6. Implementation
@@ -103,7 +104,8 @@ The module implements the requirements completely. It is sufficiently tested and
 
 
 ## <a name="9-2"></a> 9.2 Code
-The source code to this module can be found: DEMO
+The source code of this module is located in the same file as the "Server Host". So the source code can be found [here](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/SOURCE/MOD_001_Core_Library/SUBMOD_001_002_Server_Host/serverfarm.cpp).
+
 
 ## <a name="9-3"></a> 9.3 System Test Cases
 
