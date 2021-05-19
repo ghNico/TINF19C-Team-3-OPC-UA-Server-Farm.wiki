@@ -59,31 +59,30 @@ The Logging module interacts with most of the other modules. It is called every 
 
 
 # <a name="4"></a> 4. Analysis
-This module deals with warnings, error messages and logging information about the program. This information shall be understandable to users and developers and should be displayed in the GUI.
+This module deals with warnings, error messages and logging information about the program. This information shall be understandable to users and developers and should be displayed in an Logfile and in the "User Interface".
 
 
 # <a name="5"></a> 5. Design
 The logging module is divided into two different parts. 
 
-The first part is a logfile which is created in the same directory as the server farm itself. Following is logged here for each AML configuration file:
+The first part is a logfile which is created in the same directory as the server farm itself. The workflow for each AML configuration file is the following:
 
-* If the parser can parse the selected AML configuration file
+During the parsing process of the "Parser" module the AML configuration files are checked for InstanceHierarchy´s and SystemUnitClassLib´s. If no InstanceHierarchy and SystemUnitClassLib is existing the Logger write an corrosponding error log in the logfile that the parsing process failed with error note that the AML configuration file contains no Instance Hierarchy or System Unit Class Lib. If at least one InstanceHierarchy or SystemUnitClassLib is existing the module logs the successfull serverbuild with the corrosponding configuration file and the port of the server.
 
-* Successfull server build and corresponding port (If the parsing was successfull) 
 
-* Failed parsing with error note that the AML configuration file probably contains no Instance Hierarchy or System Unit Class Lib (If the parsing was failed) 
+
 
  
-The second part is the OPC UA build-in logger, which is available in the User Interface via terminal.
+The second part is the OPC UA build-in logger (part of [open62541](https://github.com/open62541/open62541)), which is available in the User Interface via terminal.
 
 
 ## <a name="5-1"></a> 5.1 Risks
 The greatest risk is that an error occur during the logging process. So that the logging process do not work correctly. In that case the user is not able to see the logs correctly. 
 
 # <a name="6"></a> 6. Implementation
-Oure parser lib check the file on Instance Hierarchy and System Unit Class Lib. 
-Wenn beides nicht da, dann server nicht gebaut -> logging -> AML file funkt nicht
-Wenn mind. 1 davon drinnen ist -> Server gebaut + Port geloggt
+
+Since all the required functionality was known beforehand and is described in chapter 5 the module simply implements all the listed features.
+The OPC UA build-in logger is already implemented in [open62541](https://github.com/open62541/open62541).
 
 
 # <a name="7"></a> 7. Module Test
