@@ -23,7 +23,7 @@ It is written by [Niklas Huber](https://github.com/Detil12340) and [Nico Fischer
 
 
 # <a name="2"></a> 2. Introduction
-This serverfarm can be used with no further knowledge, but to make changes or to adapt the code to a different problem, you need experience in C++ an Linux. Also a deep dive into OPC UA code structre. This topic is absolutle not Entry-level so keep that in mind.
+This serverfarm can be used with no further knowledge, but to make changes or to adapt the code to a different problem, you need experience in C++ and Linux. Also a deep dive into OPC UA code structure. This topic is absolutely not beginner friendly so keep that in mind.
 
 The main purpose of the software is the simulation and testing of multiple virtual OPC
 UA servers which are simulated on one system. Each server can be configured via sperate
