@@ -63,13 +63,27 @@ This module deals with warnings, error messages and logging information about th
 
 
 # <a name="5"></a> 5. Design
-DEMO
+The logging module is divided into two different parts. 
+
+The first part is a logfile which is created in the same directory as the server farm itself. Following is logged here for each AML configuration file:
+
+* If the parser can parse the selected AML configuration file
+
+* Successfull server build and corresponding port (If the parsing was successfull) 
+
+* Failed parsing with error note that the AML configuration file probably contains no Instance Hierarchy or System Unit Class Lib (If the parsing was failed) 
+
+ 
+The second part is the OPC UA build-in logger, which is available in the User Interface via terminal.
+
 
 ## <a name="5-1"></a> 5.1 Risks
 The greatest risk is that an error occur during the logging process. So that the logging process do not work correctly. In that case the user is not able to see the logs correctly. 
 
 # <a name="6"></a> 6. Implementation
-DEMO
+Oure parser lib check the file on Instance Hierarchy and System Unit Class Lib. 
+Wenn beides nicht da, dann server nicht gebaut -> logging -> AML file funkt nicht
+Wenn mind. 1 davon drinnen ist -> Server gebaut + Port geloggt
 
 
 # <a name="7"></a> 7. Module Test
