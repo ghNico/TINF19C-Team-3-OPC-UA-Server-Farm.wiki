@@ -82,6 +82,20 @@ Following screenshot shows the logs of an example logfile:
 
 ## <a name="5"></a> 5. Testing with Test Client
 
+For testing the Server farm the [OPC UA Client UA-Expert](https://www.unified-automation.com/products/development-tools/uaexpert.html) can be used. So you need to install it. 
+
+Following is the workflow for testing the Serverfarm with it:
+
+1. Server hinzufügen -> Adresse mit Port angeben (siehe Scrennshot) (nur als pfad hinzugefügt)
+
+2. Auf directory expanden (+ drücken) 
+
+3. Server in Leiste machen
+
+4. Auf Connector clicken um mit server zu verbinden
+
+5. Exploerer structur wo AML Structure angezeigt wird
+
 
 ## <a name="6"></a> 6. Shut down Server Farm
 
