@@ -14,7 +14,6 @@
 * [8. Summary](#8)
 * [9. Appendix](#9)
     * [9.1 References](#9-1)
-    * [9.2 Code](#9-2)
 
 This module documentation is written by [Niklas Huber](https://github.com/Detil12340) and developed and implemented by [Nico Fischer](https://github.com/ghNico) and [Philipp Förster](https://github.com/PhilippFoerster).
 
@@ -81,9 +80,22 @@ Therefore, the module contains two other modules, the "Parser" and the "Server h
 
 # <a name="5"></a> 5. Design
 
-Server Host schickt Datei den parser -> Parser geht durch datei -> Gibt ServerHost Object mit allen properties zurück -> ServerHost nimmt sich relevante properties aus -> startet Server
+This module is designed to parse the AML configuration file(s), select the relevant properties from it and start the server(s) (and shut them down).
+Therefore the module and its submodules has the following workflow for each AML configuration file / server:
 
-DEMO
+1. Get AML configuration file from the "User Interface"
+
+2. "Server Host" give the file to the parser
+
+3. "Parser" parses the file into an Object and give it back to "Server Host"
+
+4. Select the relevant properties for server start
+
+5. Load the properties into the server and start it
+
+6. Shut the server down if required  
+
+All relevant events are logged via the "Logger".
 
 
 ## <a name="5-1"></a> 5.1 Risks
@@ -93,7 +105,7 @@ However, this module contains the ruleset for parsing and loading the configurat
 
 
 # <a name="6"></a> 6. Implementation
-Auf Submodule verweisen
+All feature of this module are implemented in its submodules. So for more information about the implementation, see ["Parser"](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/SUBMOD.001.001:-Parser) and ["Server Host"](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/SUBMOD.001.002-Server-Host).
 
 
 # <a name="7"></a> 7. Module Test
@@ -111,7 +123,3 @@ The Core Library module is the most important and powerful module of all. It ful
 - [SAS](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/System-Architecture)
 - [STP](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/Systemtestplan)
 - [STR](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/Systemtestreport)
-
-
-## <a name="9-2"></a> 9.2 Code
-The source code to this module can be found: DEMO
