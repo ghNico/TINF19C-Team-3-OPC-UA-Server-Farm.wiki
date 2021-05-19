@@ -44,7 +44,7 @@ The Module Documentation (MOD) describes the architecture, the interfaces and th
 ## <a name="3-1"></a> 3.1 User View
 From the user point of view the UI should complete the following tasks:
 
-1. Offer the possibility to upload a maximum of 10 AML file for the configuration of a maximum of 10 servers.
+1. Offer the possibility to upload a DEMO: UNENDLICH VIELE THEORETISCH AML file for the configuration of a maximum of 10 servers.
 
 2. Give the user the ability to start the server farm with the selected AML configuration files.
 
@@ -71,16 +71,17 @@ In order to ensure that the server farm can start successfully the inputs must b
 Furthermore, the user needs the ability to start the servers (and shut them down later) and he must be informed of any problems that occur or of the completion of the conversion.
 
 # <a name="5"></a> 5. Design
-DEMO
+Starten der Serverfarm mit allen gewünschten AML files als parameter (1- kein hardgecodetes maximum (Portanzahl))
+OPC UA Logger zeigt sich in UI
+Shutdown via STRG + C
+
 
 ## <a name="5-1"></a> 5.1 Risks
-DEMO
+Wenn neues Terminal, und Serverfarm nochmal starten -> fehler da Ports belegt sind -> Fehler wird von System automatisch abgelaufen (Error Binding server socket) -> server von 1. Terminal laufen weiter
 
 
 # <a name="6"></a> 6. Implementation
 Since all the required functionality was known beforehand and is described in chapter 5 the module simply implements all the listed functions.
-
-DEMO
 
 
 # <a name="7"></a> 7. Module Test
