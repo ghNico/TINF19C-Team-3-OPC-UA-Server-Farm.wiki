@@ -79,26 +79,28 @@ At last the servers are shut down.
 
 
 # <a name="5"></a> 5. Design
-
-
-DEMO:
-Prozess der angestoßen wird wenn Server Host aufgerufen wird
-
 This module is designed to give the parser files for parsing, select properties form the parsed files, start the servers with them and finally shut them down.
 
-In order to start the process the "User Interface" must trigger it. Therefore, they call the "_DEMO_" function of this module.
+In order to start the process the "User Interface" must trigger it.
 
-After triggering the parsing the call structure is as follows: Instance Hierarchy und SYStemunit class lib rekurisv auf einträge durchsucht -> wenn es diese Variable gibt wird Server Node mit Variable und allen internal elements allen attributen und allen external interfaces und allen SystemUnitclasses und allen Role Requirements hinzugefügt -> starten des Server mit properties (starting UA_Server) (server hält sich selbst am laufen & wenn Shut down (STrg + c/ Delete code) dann werden alle server geschlossen)  
+After getting the parsed AML configuration file back from the parser the workflow is the following: 
+1. Search for InstanceHierarchy´s and SystemUnitClassLib´s recursively in the AML configuration file
+
+2. Add all InternalElement´s, Attribute´s, ExternalInterface´s, SystemUnitClasse´s and RoleRequirement´s
+
+3. Start the Server with the selected properties
+
+The servers are running until the are all shut down with ctrl + c in the terminal.
 
 All these steps are functions that are implemented in the Server Host.
 
 ## <a name="5-1"></a> 5.1 Risks
-Ports sind belegt
+The biggest risk of this module is that the ports for starting the servers are already occupied. Due to that the hole functionality of this project are in danger because the server farm can´t start.
 
 
 # <a name="6"></a> 6. Implementation
-DEMO
-
+Since all the required functionality was known beforehand and is described in chapter 5 the module simply implements all the listed features.
+For a more technical view please review the sourcecode file [serverfarm.cpp](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/SOURCE/MOD_001_Core_Library/SUBMOD_001_002_Server_Host/serverfarm.cpp). There are inline comments for better understanding.
 
 # <a name="7"></a> 7. Module Test
 The system tests cover the whole functionality of this program contain tests to guarantee the correct function of this module as well. The system test plan or chapter 9.3 provides more information about these tests.
@@ -106,11 +108,6 @@ The system tests cover the whole functionality of this program contain tests to 
 
 # <a name="8"></a> 8. Summary
 This module implements all the necessary requirements and it is sufficiently tested. Relevant information regarding the parsing and the server starting/closing processes are logged to inform the user.
-
-_DEMO:
-- Vorteile
-- Nachteile
-- Ausblick_
 
 
 # <a name="9"></a> 9. Appendix
@@ -122,7 +119,7 @@ _DEMO:
 
 
 ## <a name="9-2"></a> 9.2 Code
-The source code to this module can be found: DEMO
+The source code to this module can be found [here](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/SOURCE/MOD_001_Core_Library/SUBMOD_001_002_Server_Host).
 
 ## <a name="9-3"></a> 9.3 System Test Cases
 
