@@ -6,7 +6,8 @@
     * [3.1 Preparations](#3.1)
     * [3.2 Installation](#3.2)
 * [4. Starting Server Farm](#4)
-* [5. Shut down Server Farm](#5)
+* [5. Testing with Test Client](#5)
+* [6. Shut down Server Farm](#6)
 
 
 
@@ -26,8 +27,8 @@ It is written by [Niklas Huber](https://github.com/Detil12340) and [Nico Fischer
 This serverfarm can be used with no further knowledge, but to make changes or to adapt the code to a different problem, you need experience in C++ and Linux. Also a deep dive into OPC UA code structure. This topic is absolutely not beginner friendly so keep that in mind.
 
 The main purpose of the software is the simulation and testing of multiple virtual OPC
-UA servers which are simulated on one system. Each server can be configured via sperate
-profiles and will start after finishing the configuration. From a user perspective, the main use
+UA servers which are simulated on one system. Each server can be configured via sparate
+profiles and will start after finishing the configuration. From an user perspective, the main use
 case of this software is testing clients with the simulated servers.
 
 # <a name="3"></a> 3. Installation
@@ -48,10 +49,10 @@ You also need **g++** and your **AML configuration files** (.aml file with at le
    Your directory should look like the this:
    ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/directory.png)
    
-   And your parser directory should like this:
+   And your parser directory should look like this:
    ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/parser-directory.png)
 
-4. Move your AML configuration files in the same directory as the serverfarm.cpp file. If you need test AML files you can find 10 [here](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/EXECUTABLE/AML%20configuration%20files)
+4. Move your AML configuration files in the same directory as the serverfarm.cpp file. If you need test AML files you can find them [here](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/EXECUTABLE/AML%20configuration%20files).
 
 
 ## <a name="4"></a> 4. Starting Server Farm
@@ -75,12 +76,14 @@ You also need **g++** and your **AML configuration files** (.aml file with at le
 
 During initialisation a LogFile is created in the same Path, as the serverfarm will be. 
 
-Following screenshot shows a the logs of an example logfile:
+Following screenshot shows the logs of an example logfile:
 
 ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/logfile.png)
 
+## <a name="5"></a> 5. Testing with Test Client
 
-## <a name="5"></a> 5. Shut down Server Farm
+
+## <a name="6"></a> 6. Shut down Server Farm
 
 For shutting down the server farm you neet to use **ctrl + c** in the Terminal.
 
