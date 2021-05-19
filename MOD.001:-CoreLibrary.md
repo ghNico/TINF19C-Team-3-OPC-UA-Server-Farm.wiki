@@ -71,6 +71,8 @@ The user select up to ten configuration files in the "User Interface". The selec
 
 To communicate with the user, this module uses its submodules. For instance, the "Server Host" to load the properties in the server, which can be seen with the test client.
 
+All relevant events are logged via the "Logger".
+
 ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/Module%20Documentation/Core%20Library.png)
 
 # <a name="4"></a> 4. Analysis
@@ -94,8 +96,6 @@ Therefore the module and its submodules has the following workflow for each AML 
 5. Load the properties into the server and start it
 
 6. Shut the server down if required  
-
-All relevant events are logged via the "Logger".
 
 
 ## <a name="5-1"></a> 5.1 Risks
