@@ -1,5 +1,3 @@
-The System Architecture is written by [Philipp Förster](https://github.com/PhilippFoerster).
-
 - [1.  Introduction](#1.)
   - [1.1 Glossar](#1.)
 - [2. System Overview](#2.)
@@ -30,6 +28,9 @@ The System Architecture is written by [Philipp Förster](https://github.com/Phil
   - [6.9 Testability](#6.9)
   - [6.10 Availability](#6.10)
 - [7. References](#7.)
+
+The System Architecture is written by [Philipp Förster](https://github.com/PhilippFoerster).
+
 
 # <a name="1."></a>1. Introduction
 The project is about creating a server farm in order to test OPC UA clients locally. It must be able to run many instances of servers which will be accessible via network. They will be 
