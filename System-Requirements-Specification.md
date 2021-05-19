@@ -23,6 +23,8 @@
   - [4.6 /NF60/License](#4.6)
 - [5. References](#5.)
 
+The System Requirements Specification is written by [Nico Fischer](https://github.com/ghNico).
+
 # <a name="1."></a> 1.	Introduction	
 The goal of this project is to develop a Server farm which supports the testing of OPC UA Cli-ents. The Server farm should provide multiple virtual OPC UA Server via Network. These virtu-al OPC UA Server profiles should be parameterizable via an AutomationML configuration file (in CAEX 3.0).  In conclusion, the software should simulate multiple OPC UA Servers on one computer for testing OPC UA Clients. The target group are developer and tester of applica-tions with OPC UA Client-Interface. The documentation of the software as well as the docu-mentation of the development and project is also part of the goal.
 ## <a name="1.1"></a>1.1.	Product Environment
