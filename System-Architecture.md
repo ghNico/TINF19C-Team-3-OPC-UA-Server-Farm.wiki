@@ -1,3 +1,5 @@
+The System Architecture is written by [Philipp Förster](https://github.com/PhilippFoerster).
+
 - [1.  Introduction](#1.)
   - [1.1 Glossar](#1.)
 - [2. System Overview](#2.)
