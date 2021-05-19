@@ -80,8 +80,11 @@ The Core Library module needs to be able to convert a AML configuration file int
 Therefore, the module contains two other modules, the "Parser" and the "Server host", as well as other important information needed for loading and display data in the server. 
 
 # <a name="5"></a> 5. Design
+
+Server Host schickt Datei den parser -> Parser geht durch datei -> Gibt ServerHost Object mit allen properties zurück -> ServerHost nimmt sich relevante properties aus -> startet Server
+
 DEMO
-_Was macht dieses Modul; Vereinfacht wie es es macht; Was muss getriggert werden damit Start; call structure_
+
 
 ## <a name="5-1"></a> 5.1 Risks
 This module is the main part of the entire system, so the risk is the most important to be handled. It contains the “Parser” that is responsible for the parsing and the “Server Host” module whose result is needed to load into the server and thus to return something to the user. These modules are described separately, so their risks and how to handle them, can be read in the mentioned module documentations.
@@ -90,11 +93,7 @@ However, this module contains the ruleset for parsing and loading the configurat
 
 
 # <a name="6"></a> 6. Implementation
-_macht es hier sinn die Struktur der AML Fils zu erklären?_
-
-_da parser und serverhost in submoduls erklärt_
-
-_evtl. allgemeine Struktur erklären?_
+Auf Submodule verweisen
 
 
 # <a name="7"></a> 7. Module Test
@@ -102,13 +101,8 @@ The system tests cover the whole functionality of this program contain tests to 
 
 
 # <a name="8"></a> 8. Summary
-The Core Library module is the most important and powerful module of all. It fulfills a lot of tasks e.g. handling all servers workflow. 
+The Core Library module is the most important and powerful module of all. It fulfills a lot of tasks e.g. handling all servers workflow. But the logic and further details are described in the corresponding submodules "Parser" and "Server Host".
 
-_Vorteil des Moduls_
-
-_Nachteil des Moduls_
-
-_Ausblick_ 
 
 # <a name="9"></a> 9. Appendix
 
