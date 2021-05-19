@@ -79,6 +79,8 @@ At last the servers are shut down.
 
 
 # <a name="5"></a> 5. Design
+
+
 DEMO:
 Prozess der angestoßen wird wenn Server Host aufgerufen wird
 
@@ -86,13 +88,12 @@ This module is designed to give the parser files for parsing, select properties 
 
 In order to start the process the "User Interface" must trigger it. Therefore, they call the "_DEMO_" function of this module.
 
-After triggering the parsing the call structure is as follows: _DEMO_
+After triggering the parsing the call structure is as follows: Instance Hierarchy und SYStemunit class lib rekurisv auf einträge durchsucht -> wenn es diese Variable gibt wird Server Node mit Variable und allen internal elements allen attributen und allen external interfaces und allen SystemUnitclasses und allen Role Requirements hinzugefügt -> starten des Server mit properties (starting UA_Server) (server hält sich selbst am laufen & wenn Shut down (STrg + c/ Delete code) dann werden alle server geschlossen)  
 
-All these steps are functions that are implemented in the Server Host
+All these steps are functions that are implemented in the Server Host.
 
 ## <a name="5-1"></a> 5.1 Risks
-DEMO:
-- Wrong Properties
+Ports sind belegt
 
 
 # <a name="6"></a> 6. Implementation
