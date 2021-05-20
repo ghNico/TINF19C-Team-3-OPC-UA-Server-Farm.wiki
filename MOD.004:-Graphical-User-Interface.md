@@ -10,10 +10,10 @@
 * [5. Design](#5)
     * [5.1 Risks](#5-1)
 * [6. Implementation](#6)
-* [8. Summary](#8)
-* [9. Appendix](#9)
-    * [9.1 References](#9-1)
-    * [9.2 Code](#9-2)
+* [7. Summary](#8)
+* [8. Appendix](#9)
+    * [8.1 References](#9-1)
+    * [8.2 Code](#9-2)
 
 This module documentation is written by [Niklas Huber](https://github.com/Detil12340) and [Niclas Hörber](https://github.com/NiclasHoerber). It is developed and implemented by [Niclas Hörber](https://github.com/NiclasHoerber).
 
@@ -102,16 +102,16 @@ Since all the required functionality was known beforehand and is described in ch
 For that, the .Net IO functionality was used for interacting with the file system and path handling. All the functions were put on visibility private except for the “MainWindow”.
 
 
-# <a name="8"></a> 8. Summary
+# <a name="8"></a> 7. Summary
 The module would implement the requirements completely, but it is not implemented in the final product (as already mentioned).
 
 
-# <a name="9"></a> 9. Appendix
-## <a name="9-1"></a> 9.1 References
+# <a name="9"></a> 8. Appendix
+## <a name="9-1"></a> 8.1 References
 - [SRS](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/System-Requirements-Specification)
 - [SAS](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/System-Architecture)
 
 
-## <a name="9-2"></a> 9.2 Code
+## <a name="9-2"></a> 8.2 Code
 The source code to this module can be found: [Graphical_User_Interface](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/SOURCE/MOD_004_Graphical_User_Interface/Source_Code)
 
