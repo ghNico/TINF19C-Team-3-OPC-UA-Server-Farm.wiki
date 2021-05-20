@@ -49,8 +49,7 @@ From the user point of view the Logger module should implement the following asp
 4. Providing a Logfile where all the logs are stored.
 
 ## <a name="3-2"></a> 3.2 Requirements
-The Logging module is linked with the requirements described in LF60. It states that the module requires to set up a possibility to provide the user with error and event information via the command line or in a logfile. The Logger writes all logs in a logfile. 
-The logs of the hole system will be stored in a logfile.
+The Logging module is linked with the requirements described in LF60. It states that the module requires to set up a possibility to provide the user with error and event information via the command line or in a logfile. The Logger write a part of the logs in a logfile and the other part in the "User Interface". 
 
 ## <a name="3-1"></a> 3.3 Module Context
 The Logging module interacts with most of the other modules. It is called every time an error occurs, a warning must be displayed or information about the program sequence should be logged.
@@ -67,13 +66,10 @@ The logging module is divided into two different parts.
 
 The first part is a logfile which is created in the same directory as the server farm itself. The workflow for each AML configuration file is the following:
 
-During the parsing process of the "Parser" module the AML configuration files are checked for InstanceHierarchy´s and SystemUnitClassLib´s. If no InstanceHierarchy and SystemUnitClassLib is existing the Logger write an corrosponding error log in the logfile that the parsing process failed with error note that the AML configuration file contains no Instance Hierarchy or System Unit Class Lib. If at least one InstanceHierarchy or SystemUnitClassLib is existing the module logs the successfull serverbuild with the corrosponding configuration file and the port of the server.
-
-
-
+During the parsing process of the "Parser" module the AML configuration files are checked for InstanceHierarchy´s and SystemUnitClassLib´s. If no InstanceHierarchy and SystemUnitClassLib is existing the Logger write an corrosponding error log in the logfile that the parsing process failed with error note that the AML configuration file contains no Instance Hierarchy or System Unit Class Lib. If at least one InstanceHierarchy or SystemUnitClassLib is existing the module logs the successfull server build with the corrosponding configuration file and the port of the server.
 
  
-The second part is the OPC UA build-in logger (part of [open62541](https://github.com/open62541/open62541)), which is available in the User Interface via terminal.
+The second part is the OPC UA build-in logger (part of [open62541](https://github.com/open62541/open62541)), which is available in the "User Interface" via terminal.
 
 
 ## <a name="5-1"></a> 5.1 Risks
