@@ -39,7 +39,7 @@ The Module Documentation (MOD) describes the architecture, the interfaces and th
 # <a name="3"></a> 3. Module Requirements
 
 ## <a name="3-1"></a> 3.1 User View
-This Module is the most important Module because it handels the logic of the software. It validate the AML configuration file, parse it into the right format, load the data from the parsed file into the corrosponding server, starts and runs the servers and shut them down, if requierd. It can start maximum 10 Servers. This module contains the submodules "Parser" and "Server Host" both described in an additional module documentation. 
+This Module is the most important Module because it handels the logic of the software. It validate the AML configuration file, parse it into the right format, load the data from the parsed file into the corrosponding server, starts and runs the servers and shut them down, if requierd. This module contains the submodules "Parser" and "Server Host" both described in an additional module documentation. 
 
 So from the users perspective, the module is supposed to:
 
@@ -47,9 +47,9 @@ So from the users perspective, the module is supposed to:
 
 2. Parsing the selected configuration files to the right format.
 
-3. Start, run and shut down the simulated servers.
+3. Display the properties from configuration files in each server.
 
-4. Display the properties from configuration files in each server.
+4. Start, run and shut down the simulated servers.
 
 ## <a name="3-2"></a> 3.2 Requirements
 
@@ -67,7 +67,7 @@ If the server should be stopped or shut down like in LF50 the Server Host submod
 ## <a name="3-1"></a> 3.3 Module Context
 The Core Library is the most important module of the whole system because it contains the logic of the whole software. So all other modules work directly together with the Core Library.
 
-The user select up to ten configuration files in the "User Interface". The selected files are given to the "Server Host" which forward it to the "Parser" how parse it into the right format and then sends the required properties from it to the "Server Host" for loading them into the servers. The Core Library also uses the module “Logger” to create and write logs.
+The user select at least one AML configuration file in the "User Interface". The selected files are given to the "Server Host" which forward it to the "Parser" who parse it into the right format and then gives the required properties from it to the "Server Host" for loading them into the servers. The Core Library also uses the module “Logger” to create and write logs.
 
 To communicate with the user, this module uses its submodules. For instance, the "Server Host" to load the properties in the server, which can be seen with the test client.
 
@@ -101,7 +101,7 @@ Therefore the module and its submodules has the following workflow for each AML 
 ## <a name="5-1"></a> 5.1 Risks
 This module is the main part of the entire system, so the risk is the most important to be handled. It contains the “Parser” that is responsible for the parsing and the “Server Host” module whose result is needed to load into the server and thus to return something to the user. These modules are described separately, so their risks and how to handle them, can be read in the mentioned module documentations.
 
-However, this module contains the ruleset for parsing and loading the configuration file into the server. So it is necessary that the communication between the submodules work correctly. This means that it is very important that the parser sends all relevant properties correctly to the "Server Host". The communication to the other modules is also a very important, because if they don´t work correctly the whole system can work incorrectly. For example the communication with the "Logger". If that works not correct and the user is selecting a configuration file with wrong structure. The system would recognize the wrong structure and would try to write it into the logs. Due to the communcation problem it would write no or wrong logs. So the user isn´t able to see why server isn´t starting. 
+However, this module contains the ruleset for parsing and loading the configuration file into the server. So it is necessary that the communication between the submodules work correctly. This means that it is very important that the parser sends the parsed file correctly to the "Server Host". The communication to the other modules is also a very important, because if they don´t work correctly the whole system can work incorrectly. For example the communication with the "Logger". If that works not correct and the user is selecting a configuration file with wrong structure. The system would recognize the wrong structure and would try to write it into the logs. Due to the communcation problem it would write no or wrong logs. So the user isn´t able to see why server isn´t starting. 
 
 
 # <a name="6"></a> 6. Implementation
