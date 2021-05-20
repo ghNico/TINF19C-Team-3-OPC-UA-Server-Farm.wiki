@@ -33,7 +33,7 @@ Tested and developed on a Debian Based Ubuntu Machine.
 
 ## <a name="3.1"></a> 3.1 Preparations
 
-The Serverfarm uses the open62541(https://github.com/open62541/open62541) stack to create OPC UA Servers. So you need to install it from [source](https://open62541.org/doc/current/installing.html) or use the [compiled versions](https://open62541.org/releases/) of them. In both cases an **open62541.c** and **open62541.h** file is needed for using the OPC UA Server Farm. You can find both files also in oure [Git](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/SOURCE/MOD_001_Core_Library/SUBMOD_001_002_Server_Host).
+The Serverfarm uses the open62541(https://github.com/open62541/open62541) stack to create OPC UA Servers. So you need to install it from [source](https://open62541.org/doc/current/installing.html) or use the [compiled versions](https://open62541.org/releases/) of them. In both cases an **open62541.c** and **open62541.h** file is needed for using the OPC UA Server Farm. You can find both files also in our [Git](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/SOURCE/MOD_001_Core_Library/SUBMOD_001_002_Server_Host).
 
 You also need **g++** and your **AML configuration files** (.aml file with at least one InstanceHierarchy or SystemUnitClassLib) for each server. If you need test AML files you can find them [here](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/EXECUTABLE/AML%20configuration%20files).
 
