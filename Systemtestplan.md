@@ -23,21 +23,68 @@ The Systemtestplan is written by [Daniel Zichler](https://github.com/Clawset) an
 
 # <a name="1"></a> 1. Scope
 
+The STP (System Test Plan) specifies the test strategy and test planning. It references tests to be performed to verify the accordance of the demanded features given by the SRS (System Requirements Specification) to the implemented features. The document derived from the STP is the STR (System Test Report) where additionally the results are given.
+
 # <a name="2"></a> 2. Definitions
 
+**AML** Automation Markup Language
+**Test Client** for testing and developing the OPC UA Client UA-Expert was used
+**UI** User Interface
+**GUI** Graphical User Interface
+**CLI** Command Line Interface
+
 # <a name="3"></a> 3. Product names and attributes
+The following test objects must be verified:
 
 # <a name="4"></a> 4. Features
+The following requirements must be verified, as long as they are not classified as “Not to be tested”. This table shows the test coverage between functionality and test suites or test cases.
+
+| Req.-ID                      |                     Functionality                     | Priority       | Testsuite ID                   |
+|------------------------------|:-----------------------------------------------------:|----------------|--------------------------------|
+| LF10: Command Line Interface | checks if user input is valid, UI is not to be tested | A              | TS-001: Command Line Interface |
+| LF10: Command Line Interface | checks if user input is valid, UI is not to be tested | A              | TS-001: Command Line Interface |
+| LF10: Command Line Interface | checks if user input is valid, UI is not to be tested | A              | TS-001: Command Line Interface |
+| LF10: Command Line Interface | checks if user input is valid, UI is not to be tested | A              | TS-001: Command Line Interface |
+| LF10: Command Line Interface | checks if user input is valid, UI is not to be tested | A              | TS-001: Command Line Interface |
+| LF10: Command Line Interface | checks if user input is valid, UI is not to be tested | A              | TS-001: Command Line Interface |
 
 # <a name="5"></a> 5. Test preparation strategy
+The creation of tests will be application case-based. Two main application cases can be identified, the User Interface and the Core Library.
+
+The User Interface contains selecting of configuration AML files and redirecting the selected files to the Core Library. Furthermore, Errors and other Events are displayed in the User Interface.
+
+The Core Library contains the main functions which are made of parsing AML configuration files, configuring Servers with the parsed files and starting these Servers. The functionalities can be tested using the Test Client.
+
 
 # <a name="6"></a> 6. Test execution strategy
+Since it is a further development of an already existing software, a complete test is not necessary, but it is still useful. The test should be divided into the following phases:
+
+1.  Graphical User Interface
+
+2.  Core Library
+
+Since the GUI will not be tested, there will only be a check if the CLI takes multiple AML files as Input. In the end, the Core Library is tested using the provided Test Client. 
 
 # <a name="7"></a> 7. Test Equipment
+The following equipment must be available for testing:
+* A computer with Linux
+* OPC UA Demo Client [Download Here](https://www.unified-automation.com/products/development-tools/uaexpert.html)
+* 10 different Automation ML files
 
 # <a name="8"></a> 8. Test schedule and Budget
+| Test         |       Date       | Tester         |
+|--------------|:----------------:|----------------|
+| GUI          | Not to be tested | Daniel Zichler |
+| Core Library | Wed, 19.05.2021  | Daniel Zichler |
+
+The GUI will not be tested as it is not a necessary product requirement. The Core Library can be tested once the files have been input using the CLI. Using the Test Client, the output of the Core Library will be tested.
+
+No budget is needed for the tests, as they are all performed by hand.
 
 # <a name="9"></a> 9. Test planning
+| Testsuite | Test objective | Testplan Creator | Testplan Reviewer | Tester         |
+|-----------|:--------------:|------------------|-------------------|----------------|
+| TS-001    | Core Library   | Zichler Daniel   | Zichler Daniel    | Zichler Daniel |
 
 # <a name="10"></a> 10. Appendix: Testcases
 
