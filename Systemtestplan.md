@@ -36,6 +36,13 @@ The STP (System Test Plan) specifies the test strategy and test planning. It ref
 # <a name="3"></a> 3. Product names and attributes
 The following test objects must be verified:
 
+| Req.-ID                      |                     Product Number                    | Product name   | Product Description            |
+|------------------------------|:-----------------------------------------------------:|----------------|--------------------------------|
+| 1 | Build v1.0 | Core Library: Parser | Part of the Core Library, parses AML configuration files and checks if the files syntax is valid |
+| 2 | Build v1.0 | Core Library: Server Host | Part of the Core Library, loads properties from parsed AML configuration files, handles start-ups and shutdowns of servers, redirects AML files from the User Interface to the Parser, redirects logs from the Parser to the Logger module ​|
+| 3 | Build v1.0 | User Interface | User Interface to select one to up to ten AML configuration files as input, shows logs received from the Server Host, controls only AML files are sent to the Server Host ​|
+| 4 | Build v1.0 | Logger | Deals with warnings, error messages and logging information and displays understandable information in the GUI ​|
+
 # <a name="4"></a> 4. Features
 The following requirements must be verified, as long as they are not classified as “Not to be tested”. This table shows the test coverage between functionality and test suites or test cases.
 
