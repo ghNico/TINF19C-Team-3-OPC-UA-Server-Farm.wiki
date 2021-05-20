@@ -44,13 +44,15 @@ Form the user point of view the Server Host should complete the following tasks:
 
 1. Receive and forward the configuration file to the "Parser"
 
-2. Select and load the right properties for configuration
+2. Get the parsed file back from the "Praser"
 
-3. Start the servers with the configurations
+3. Select and load the right properties for configuration
 
-4. Shut down the serves if required
+4. Start the servers with the configurations
 
-5. Give all logs during the other steps to the "Logger" module
+5. Shut down the serves if required
+
+6. Give all logs during the other steps to the "Logger" module
 
 
 ## <a name="3-2"></a> 3.2 Requirements
@@ -71,7 +73,7 @@ It is part of the "Core Library" module, so naturally it works together with the
 
 # <a name="4"></a> 4. Analysis
 
-The first step is to get the AML configuration files form the "User Interface" and transmit it to the other submodule "Parser". 
+The first step is to get the AML configuration files form the "User Interface" and give it to the other submodule "Parser". 
 
 The next two steps are the main task of this module: Select all relevant properties from the parsed files and start the servers with them.
 
