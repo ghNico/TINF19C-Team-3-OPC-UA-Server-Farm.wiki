@@ -15,7 +15,6 @@
 * [9. Appendix](#9)
     * [9.1 References](#9-1)
     * [9.2 Code](#9-2)
-    * [9.3 Module Test Cases](#9-3)
 
 This module documentation is written by [Niklas Huber](https://github.com/Detil12340) and developed and implemented by [Nico Fischer](https://github.com/ghNico) and [Philipp Förster](https://github.com/PhilippFoerster).
 
@@ -105,7 +104,7 @@ Since all the required functionality was known beforehand and is described in ch
 For a more technical view please review the source code file [serverfarm.cpp](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/blob/master/SOURCE/MOD_001_Core_Library/SUBMOD_001_002_Server_Host/serverfarm.cpp). There are inline comments for better understanding.
 
 # <a name="7"></a> 7. Module Test
-The system tests cover the whole functionality of this program contains tests to guarantee the correct function of this module as well. The system test plan or chapter 9.3 provides more information about these tests.
+The system tests cover the whole functionality of this program contains tests to guarantee the correct function of this module as well. This module is tested within the "Core library". So the corresponding tests can be found in [chapter 9.3 of the Core Library](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/MOD.001:-CoreLibrary#9-2) or in the [STR](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/Systemtestreport)
 
 
 # <a name="8"></a> 8. Summary
@@ -123,7 +122,4 @@ This module implements all the necessary requirements and it is sufficiently tes
 ## <a name="9-2"></a> 9.2 Code
 The source code to this module can be found [here](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/SOURCE/MOD_001_Core_Library/SUBMOD_001_002_Server_Host).
 
-## <a name="9-3"></a> 9.3 System Test Cases
-
-DEMO
 
