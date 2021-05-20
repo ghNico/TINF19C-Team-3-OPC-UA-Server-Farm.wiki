@@ -42,11 +42,12 @@ The following requirements must be verified, as long as they are not classified 
 | Req.-ID                      |                     Functionality                     | Priority       | Testsuite ID                   |
 |------------------------------|:-----------------------------------------------------:|----------------|--------------------------------|
 | LF10: Command Line Interface | checks if user input is valid, UI is not to be tested | A              | TS-001: Command Line Interface |
-| LF10: Command Line Interface | checks if user input is valid, UI is not to be tested | A              | TS-001: Command Line Interface |
-| LF10: Command Line Interface | checks if user input is valid, UI is not to be tested | A              | TS-001: Command Line Interface |
-| LF10: Command Line Interface | checks if user input is valid, UI is not to be tested | A              | TS-001: Command Line Interface |
-| LF10: Command Line Interface | checks if user input is valid, UI is not to be tested | A              | TS-001: Command Line Interface |
-| LF10: Command Line Interface | checks if user input is valid, UI is not to be tested | A              | TS-001: Command Line Interface |
+| LF20: File validation | Checks the input file for validity | A              | TS-002: Core Library |
+| LF30: Server configuration | Configures the Server according to given input configuration | A              | TS-002: Core Library |
+| LF40: Server start-up | Starts Server after finishing configuration | A              | TS-002: Core Library |
+| LF50: Server shutdown  | Stops Server after external interrupt | B              | TS-002: Core Library |
+| LF60: Logging | Errors and other Events are displayed in a log file | B              | TS-001: Command Line Interface |
+
 
 # <a name="5"></a> 5. Test preparation strategy
 The creation of tests will be application case-based. Two main application cases can be identified, the User Interface and the Core Library.
