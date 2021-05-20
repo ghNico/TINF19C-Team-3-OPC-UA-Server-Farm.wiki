@@ -50,11 +50,11 @@ So from the users perspective, the module is supposed to:
 1. Take the selected AML configuration file
 2. Check the files syntax
 3. Parse the file
-4. Return objects with the informations from the AML nodes
+4. Return a object with the informations from the AML nodes for each configuration file
 
 
 ## <a name="3-2"></a> 3.2 Requirements
-The parser partly implements the requirements LF20 and LF30. 
+The parser implements the requirements LF20 and partly LF30. 
 
 The LF20 requirement describe that the AML configuration file is checked for validity. If errors occur, they will be logged. So the parser trys to parse the file. If an error occurs the parsing process is canceled, if not the parsed file is given to the "Server Host" module. The logging is not handled by this module.
 
@@ -62,7 +62,7 @@ According to LF30 the server shall be configured according to the specified conf
 
 ## <a name="3-1"></a> 3.3 Module Context
 The Parser is one of the most important modules of the system because it is responsible to parse the properties to configurate the server. It is part of the "Core Library", so natural it works together with the "Server Host" and the "Core Library".
-The Parser gets the AML configuration file to be parsed from the "Server Host", parse it and then transmit the data back to the "Server Host". During the parsing it trasmits logging data also via "Server Host" to the "Logger", e.g. if the parsing was successfull or failed. The trigger to start the parsing is given from the "Server Host".
+The Parser gets the AML configuration file to be parsed from the "Server Host", parse it and then gives the data back to the "Server Host". During the parsing it gives logging data also via "Server Host" to the "Logger", e.g. if the parsing was successfull or failed. The trigger to start the parsing is given from the "Server Host".
 
 ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/Module%20Documentation/Parser.png)
 
@@ -74,7 +74,7 @@ The first step is the file format analysis where the Parser needs to check if th
 The next step is also the main feature, where the module is parsing the AML configuration file.
 
 # <a name="5"></a> 5. Design
-This module is designed to parse a given AML File into objects. Therefore, it is parsed with C++ structs into objects and child objects. 
+This module is designed to parse a given AML File into an object. Therefore, it is parsed with C++ structs into object with child objects. 
 
 In order to start the parsing process the "Server Host" must trigger it. Therefore, they call the "_DEMO_" function of this parsing module.
 
