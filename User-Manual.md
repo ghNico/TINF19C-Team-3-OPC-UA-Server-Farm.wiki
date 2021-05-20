@@ -24,21 +24,18 @@ It is written by [Niklas Huber](https://github.com/Detil12340) and [Nico Fischer
 
 
 # <a name="2"></a> 2. Introduction
-This serverfarm can be used with no further knowledge, but to make changes or to adapt the code to a different problem, you need experience in C++ and Linux. Also a deep dive into OPC UA code structure. This topic is absolutely not beginner friendly so keep that in mind.
+This serverfarm can be used with no further knowledge, but to make changes or to adapt the code to a different problem, you need experience in C++ and Linux. Also a deep dive into OPC UA code structure is helpfull. This topic is absolutely not beginner friendly so keep that in mind.
 
-The main purpose of the software is the simulation and testing of multiple virtual OPC
-UA servers which are simulated on one system. Each server can be configured via sparate
-profiles and will start after finishing the configuration. From an user perspective, the main use
-case of this software is testing clients with the simulated servers.
+The main purpose of the software is the simulation and testing of multiple virtual OPC UA servers which are simulated on one system. Each server can be configured via sparate profiles and will start after finishing the configuration. From an user perspective, the main use case of this software is testing clients with the simulated servers.
 
 # <a name="3"></a> 3. Installation
-## <a name="3.1"></a> 3.1 Preparations
-
 Tested and developed on a Debian Based Ubuntu Maschine.
 
-Our Serverfarm uses the open62541(https://github.com/open62541/open62541) stack to create OPC UA Servers. So you need to install it from from [source](https://open62541.org/doc/current/installing.html) or use the [copiled versions](https://open62541.org/releases/) of them. In both cases an open62541.c and open62541.h file is needed for using the OPC UA Server Farm. You can find both files also in oure [Git](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/SOURCE/MOD_001_Core_Library/SUBMOD_001_002_Server_Host).
+## <a name="3.1"></a> 3.1 Preparations
 
-You also need **g++** and your **AML configuration files** (.aml file with at least one InstanceHierarchy or SystemUnitClassLib) for each server.
+The Serverfarm uses the open62541(https://github.com/open62541/open62541) stack to create OPC UA Servers. So you need to install it from from [source](https://open62541.org/doc/current/installing.html) or use the [copiled versions](https://open62541.org/releases/) of them. In both cases an **open62541.c** and **open62541.h** file is needed for using the OPC UA Server Farm. You can find both files also in oure [Git](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/SOURCE/MOD_001_Core_Library/SUBMOD_001_002_Server_Host).
+
+You also need **g++** and your **AML configuration files** (.aml file with at least one InstanceHierarchy or SystemUnitClassLib) for each server. If you need test AML files you can find them [here](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/EXECUTABLE/AML%20configuration%20files).
 
 ## <a name="3.1"></a> 3.2 Installation 
 
@@ -52,7 +49,7 @@ You also need **g++** and your **AML configuration files** (.aml file with at le
    And your parser directory should look like this:
    ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/parser-directory.png)
 
-4. Move your AML configuration files in the same directory as the serverfarm.cpp file. If you need test AML files you can find them [here](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/EXECUTABLE/AML%20configuration%20files).
+4. Move your AML configuration files in the same directory as the serverfarm.cpp file. 
 
 
 ## <a name="4"></a> 4. Starting Server Farm
