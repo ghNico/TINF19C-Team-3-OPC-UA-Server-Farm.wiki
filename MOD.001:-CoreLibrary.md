@@ -127,7 +127,7 @@ The Core Library module is the most important and powerful module of all. It ful
 
 ## <a name="9-2"></a> 9.2 System Test Cases
 
-### 9.3.1 <TD-001-001> File validation of valid input file
+### 9.3.1 <TC-001-001> File validation of valid input file
 
 | Testcase ID:   |                                                                               TC-001-001                                                                               |
 |----------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
@@ -144,8 +144,53 @@ Test Steps:
 | 3    | Then open the logs which can be found under:                   | The log file is open and contains information about the start up.                                      |
 | 4    | Find the message that the server has been configured correctly | A Log message should be found within in the first few lines containing information about the start up. |
 
-Testdata: TD-001-001
+Testdata: TC-001-001
 
 | Dataset |                    TC-001-001                    | Validation | Permission Input | Permission Output |
 |---------|:------------------------------------------------:|------------|------------------|-------------------|
 | 1       | Balluff-BNI_PNT-508-105-Z015-CAEX30-20201207.aml | valid      | given            | given             |
+
+### 9.3.2 <TD-001-002> File validation of invalid input file
+
+| Testcase ID:   |                                                                               TC-001-002                                                                               |
+|----------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| Testcase Name: | File validation of invalid input file                                                                                                                                   |
+| Req.-ID:       | LF10, LF20, LF60                                                                                                                                                 |
+| Description    | The test case verifies that errors are detected during the validation of the input file. A corresponding log file will be created containing information of the error |
+
+Test Steps:
+
+| Step |                                          Action                                         | Expected Result                                                                                          |
+|------|:---------------------------------------------------------------------------------------:|----------------------------------------------------------------------------------------------------------|
+| 1    | Install the OPC UA Server Farm and open the CLI.                                        | The OPC UA Server Farm is installed on the system and the CLI is open.                                   |
+| 2    | Select a valid input file to configure the server with.                                 | The validation is executed successfully and the server will start configurated.                          |
+| 3    | Then open the logs which can be found under: <install-directory>/Serverfarm/LogFile.txt | The logfile is open and contains information about the start up.                                         |
+| 4    | Find the message that the server has been configured correctly.                         | An error message should be found within in the first few lines containing information about the failure. |
+
+Testdata: TC-001-002
+
+| Dataset |                    TC-001-002                    | Validation | Permission Input | Permission Output |
+|---------|:------------------------------------------------:|------------|------------------|-------------------|
+| 1       | Broken_Data.aml | invalid      | given            | given             |
+
+### 9.3.3 <TC-001-003> Server Start-up with valid input file
+
+| Testcase ID:   |                                                                               TC-001-003                                                                               |
+|----------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| Testcase Name: | Server Start-up                                                                                                                                   |
+| Req.-ID:       | LF10, LF20, LF30, LF40                                                                                                                                                |
+| Description    | The test case verifies that input files are parsed correctly and can be read in the Test Client. |
+
+Test Steps:
+
+| Step |                                          Action                                         | Expected Result                                                                                          |
+|------|:---------------------------------------------------------------------------------------:|----------------------------------------------------------------------------------------------------------|
+| 1    | Open the CLI and select two valid input file.                                       | The validation is executed successfully and the server will start configurated.                                   |
+| 2    | Open the Test Client and connect to the started Servers with the Test Client.        | The started Servers are shown on the left side of the Test Client.                          |
+
+Testdata: TD-001-003
+
+| Dataset |                    TC-001-003                    | Validation | Permission Input | Permission Output |
+|---------|:------------------------------------------------:|------------|------------------|-------------------|
+| 1       | KaffeMaschinen.aml | valid      | given            | given             |
+| 2       | Test_aml.aml | valid      | given            | given             |
