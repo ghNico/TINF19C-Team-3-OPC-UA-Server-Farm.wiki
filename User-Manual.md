@@ -37,6 +37,8 @@ The Serverfarm uses the open62541(https://github.com/open62541/open62541) stack 
 
 You also need **g++** and your **AML configuration files** (.aml file with at least one InstanceHierarchy or SystemUnitClassLib) for each server. If you need test AML files you can find them [here](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/EXECUTABLE/AML%20configuration%20files).
 
+For testing the Server farm the [OPC UA Client UA-Expert](https://www.unified-automation.com/products/development-tools/uaexpert.html) can be used. So you need to install it. 
+
 ## <a name="3.1"></a> 3.2 Installation 
 
 1. Create a new directory for the project (recommandation)
@@ -49,7 +51,7 @@ You also need **g++** and your **AML configuration files** (.aml file with at le
    And your parser directory should look like this:
    ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/parser-directory.png)
 
-4. Move your AML configuration files in the same directory as the serverfarm.cpp file. 
+4. Move your AML configuration files in the same directory as the serverfarm.cpp file (recommended). 
 
 
 ## <a name="4"></a> 4. Starting Server Farm
@@ -78,8 +80,6 @@ Following screenshot shows the logs of an example logfile:
 ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/logfile.png)
 
 ## <a name="5"></a> 5. Testing with Test Client
-
-For testing the Server farm the [OPC UA Client UA-Expert](https://www.unified-automation.com/products/development-tools/uaexpert.html) can be used. So you need to install it. 
 
 Following is the workflow for testing the Serverfarm with it:
 
