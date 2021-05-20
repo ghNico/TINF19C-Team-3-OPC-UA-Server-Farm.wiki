@@ -243,8 +243,11 @@ Testdata: TD-002-001
 |---------|:------------------------------------------------:|------------|------------------|-------------------|
 | 1       | KaffeMaschinen.aml | valid      | given            | given             |
 | 2       | Test_aml.aml | valid      | given            | given             |
-| 2       | Test_aml.aml | valid      | given            | given             |
-| 2       | Test_aml.aml | valid      | given            | given             |
-| 2       | Test_aml.aml | valid      | given            | given             |
-| 2       | Test_aml.aml | valid      | given            | given             |
-| 2       | Test_aml.aml | valid      | given            | given             |
+| 3       | 10Level_Last6Attri.aml | valid      | given            | given             |
+| 4       | 10Level_ea1Att.aml  | valid      | given            | given             |
+| 5       | empty_data.aml | invalid      | given            | given             |
+| 6       | 1Level_multipleAttriLevel.aml | valid      | given            | given             |
+| 7       | 1Level_multipleAttriLevel.aml | valid      | given            | given             |
+| 8       | Balluff.aml | valid      | given            | given             |
+| 9       | Balluff-BNI_PNT-508-105-Z015-CAEX30-20201207.aml | valid      | given            | given             |
+| 10      | Balluff-BNI_PNT-507-005-Z040-20201207-CAEX30.aml | valid      | given            | given             |
