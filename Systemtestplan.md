@@ -28,9 +28,13 @@ The STP (System Test Plan) specifies the test strategy and test planning. It ref
 # <a name="2"></a> 2. Definitions
 
 **AML** Automation Markup Language
+
 **Test Client** for testing and developing the OPC UA Client UA-Expert was used
+
 **UI** User Interface
+
 **GUI** Graphical User Interface
+
 **CLI** Command Line Interface
 
 # <a name="3"></a> 3. Product names and attributes
