@@ -52,11 +52,11 @@ From the user point of view the UI should complete the following tasks:
 ## <a name="3-2"></a> 3.2 Requirements
 The functional requirement mentioned in the SRS LF10 is implemented by the User Interface.
 
-According to LF10 the user should have the possibility to interact with the tool at least via a command line interface. A graphical user interface is optional. By interaction is meant that the user can select the AML configuration file for each server. Due to the omission of the exam it was decided to develop the optional GUI but due to a migration problem from Windows to Linux the implementation of it was canceled. But a short documentation about it is loaceted in this wiki.
+According to LF10 the user should have the possibility to interact with the tool at least via a command line interface. A graphical user interface is optional. By interaction is meant that the user can select the AML configuration file for each server. Due to the omission of the exam it was decided to develop the optional GUI but due to a migration problem from Windows to Linux the implementation of it was canceled. But a short documentation about it is loaceted [here](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/MOD.004:-Graphical-User-Interface).
 
 
 ## <a name="3-1"></a> 3.3 Module Context
-The module offers an interface to select multiple AML configuration files and start an virtual server farm with them. The UI needs the file for each server, that parameters are required by the "Core Library" to start the servers with the correct properties. The maximum number of servers are ten. If all the inputs are correct (it must be an .aml file), it passes all informations to the "Server Host" and starts the server farm starting process. During that process the UI transmit all logs to the "Logger".
+The module offers an interface to select multiple AML configuration files and start an virtual server farm with them. The UI needs the file for each server, that parameters are required by the "Core Library" to start the servers with the correct properties. The maximum number there are no hardcoded maximum of servers. If all the inputs are correct (it must be an .aml file), it passes all informations to the "Server Host" and starts the server farm starting process. During that process the UI transmit all logs to the "Logger".
 
 ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/Module%20Documentation/UI.png)
 
@@ -64,7 +64,7 @@ The module offers an interface to select multiple AML configuration files and st
 # <a name="4"></a> 4. Analysis
 This module is all about providing a UI to the user to start and shut down the server farm. For that the UI must provide the user with the interaction capabilities described in chapter 3.
 
-In order for the user to be able to give the required input, corresponding input options must be available. The required input results from the starting process of the server farm, the configuration files for the servers. The AML configuration file must be an .aml file. If something went wrong during the process the user is able to see the error in the logfile.
+In order for the user to be able to give the required input, corresponding input options must be available. The required input results from the starting process of the server farm, the configuration files for the servers. The AML configuration file must be an .aml file. If something went wrong during the process the user is able to see the error in the "Logger".
 
 In order to ensure that the server farm can start successfully the inputs must be valid. This is checked in the corresponding modules, not in the UI.
 
@@ -72,9 +72,9 @@ Furthermore, the user needs the ability to start the servers (and shut them down
 
 # <a name="5"></a> 5. Design
 
-This module is designed to start the server farm and shut them down. 
+This module is designed to start, monitor and shut down the server farm. 
 
-Therefore the user needs to execute the server farm file with at least one AML configuration file as parameter. The only limitiation for the amout of configuration files are the port range. There is no hardcoded limit in this project. The "Logger" module is logging all important events that occure during that process. 
+Therefore the user needs to execute the server farm file with at least one AML configuration file as parameter. The only limitiation for the amout of configuration files are the port range and maybe the hardware power. There is no hardcoded limit in this project. The "Logger" module is logging all important events that occure during that process. 
 
 It also must be possible to shut down the server farm. Therefore the user is able to shut down the complete server farm but it is not possible to shut down a induvidial server.
 
