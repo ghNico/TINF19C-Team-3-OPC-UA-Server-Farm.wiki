@@ -21,7 +21,7 @@ This module documentation is written by [Niklas Huber](https://github.com/Detil1
 
 
 # <a name="1"></a> 1. Scope
-The Module Documentation (MOD) describes the architecture, the interfaces and the main features of the module. It also describes the module/component test including the results. It can also serve as a programming or integration manual for the module. If there are some risks related to the module itself, they shall be noted and commented within this document.
+The Module Documentation (MOD) describes the architecture, the interfaces, and the main features of the module. It also describes the module/component test including the results. It can also serve as a programming or integration manual for the module. If there are some risks related to the module itself, they shall be noted and commented within this document.
 
 
 # <a name="2"></a> 2. Definitions
@@ -43,38 +43,38 @@ The Module Documentation (MOD) describes the architecture, the interfaces and th
 ## <a name="3-1"></a> 3.1 User View
 The parser is a very important part of the system because its duty is the actual parsing of the AML configuration File. It is part of the "Core Library" module.
 
-The parser must be able to parse AML files. The nodes and childnodes are parsed into objects and child objects. Some attributes of these objects are the required properties for server configuration. For example the value of an attribute node. Its main functionality is to parse the AML configuration file and check if the files syntax is valid.
+The parser must be able to parse AML files. The nodes and child nodes are parsed into objects and child objects. Some attributes of these objects are the required properties for server configuration. For example the value of an attribute node. Its main functionality is to parse the AML configuration file and check if the file's syntax is valid.
 
 So from the users perspective, the module is supposed to:
 
 1. Take the selected AML configuration file
-2. Check the files syntax
+2. Check the syntax of the file
 3. Parse the file
-4. Return a object with the informations from the AML nodes for each configuration file
+4. Return an object with the information's from the AML nodes for each configuration file
 
 
 ## <a name="3-2"></a> 3.2 Requirements
 The parser implements the requirements LF20 and partly LF30. 
 
-The LF20 requirement describe that the AML configuration file is checked for validity. If errors occur, they will be logged. So the parser trys to parse the file. If an error occurs the parsing process is canceled, if not the parsed file is given to the "Server Host" module. The logging is not handled by this module.
+The LF20 requirement describes that the AML configuration file is checked for validity. If errors occur, they will be logged. So the parser tries to parse the file. If an error occurs the parsing process is canceled, if not the parsed file is given to the "Server Host" module. The logging is not handled by this module.
 
-According to LF30 the server shall be configured according to the specified configuration file. To do that the file must be parsed in a format, the server can work with. The parser module does that. It parse the AML nodes and childnodes into objects and child objects. The other aspects of the product requirement is not handled by the Parser module.
+According to LF30, the server shall be configured according to the specified configuration file. To do that the file must be parsed in a format, the server can work with. The parser module does that. It parses the AML nodes and child nodes into objects and child objects. The other aspects of the product requirement are not handled by the Parser module.
 
 ## <a name="3-1"></a> 3.3 Module Context
-The Parser is one of the most important modules of the system because it is responsible to parse the properties to configurate the server. It is part of the "Core Library", so natural it works together with the "Server Host" and the "Core Library".
-The Parser gets the AML configuration file to be parsed from the "Server Host", parse it and then gives the data back to the "Server Host". During the parsing it gives logging data also via "Server Host" to the "Logger", e.g. if the parsing was successfull or failed. The trigger to start the parsing is given from the "Server Host".
+The Parser is one of the most important modules of the system because it is responsible to parse the properties to configure the server. It is part of the "Core Library", so natural it works together with the "Server Host" and the "Core Library".
+The Parser gets the AML configuration file to be parsed from the "Server Host", parse it, and then gives the data back to the "Server Host". During the parsing, it gives logging data also via "Server Host" to the "Logger", e.g. if the parsing was successful or failed. The trigger to start the parsing is given from the "Server Host".
 
 ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/Module%20Documentation/Parser.png)
 
 
 # <a name="4"></a> 4. Analysis
 
-The first step is the file format analysis where the Parser needs to check if the given file is .aml. So, the module accepts just an .aml file.
+The first step is the file format analysis where the Parser needs to check if the given file is .aml. So, the module accepts just a .aml file.
 
 The next step is also the main feature, where the module is parsing the AML configuration file.
 
 # <a name="5"></a> 5. Design
-This module is designed to parse a given AML File into an object. Therefore, it is parsed with C++ structs into object with child objects. 
+This module is designed to parse a given AML File into an object. Therefore, it is parsed with C++ structs into an object with child objects. 
 
 In order to start the parsing process the "Server Host" must trigger it. Therefore, they call the "_DEMO_" function of this parsing module.
 
@@ -83,13 +83,13 @@ After triggering the parsing the call structure is as follows: _DEMO_
 All these steps are functions that will be implemented in the parser.
 
 ## <a name="5-1"></a> 5.1 Risks
-As already mentioned this module is one of the most important modules of the entire system, so handling its risks is very important. If the parsing fails, the main purpose of the software is in danger. So, when the parsing process is not able to complete the error must be logged very accurate so that the user can adjust to the problem.
+As already mentioned this module is one of the most important modules of the entire system, so handling its risks is very important. If the parsing fails, the main purpose of the software is in danger. So, when the parsing process is not able to complete the error must be logged very accurately so that the user can adjust to the problem.
 
 # <a name="6"></a> 6. Implementation
-The following will show exemplary the implementation of parser for selected xml nodes. All other xml nodes are parsed with the same logic. So they won´t be shown in more detail in this documentation.
+The following will show exemplarily the implementation of the parser for selected XML nodes. All other XML nodes are parsed with the same logic. So they won´t be shown in more detail in this documentation.
 
 In order to extract the properties for the server from the configuration file, it needs to be parsed.
-Every xml element has its own C++ struct, where all attributes and child nodes are hold.
+Every XML element has its own C++ struct, where all attributes and child nodes are held.
 
 The following shows e.g. the structure of an Instance Hierarchy:
 
@@ -117,7 +117,7 @@ struct instance_hierarchy
 };
 ```
 
-All basic information like the version, name, etc. is put in the header. Almost every xml node could have this information, therefore it is present in most of the structs. All Internal Elements are present in the vector.
+All basic information like the version, name, etc. is put in the header. Almost every XML node could have this information, therefore it is present in most of the structs. All Internal Elements are present in the vector.
 
 This is some sample xml code for an Internal Element:
 
@@ -185,7 +185,7 @@ vector<internal_element> get_internal_elements(pugi::xml_node node)
 }
 ```
 
-In the parent xml node (Instance Hierarchy), all Internal Elements are searched. For each element, the struct is created. Since it consists of more structs, which are also used in other parts, every struct has its own get-function. This is also needed for recursion . Because the depth is unknown, you cannot stack for loops. The termination condition is found in the for loop. If no more child Internal Elements are found, recursion comes to an end.
+In the parent XML node (Instance Hierarchy), all Internal Elements are searched. For each element, the struct is created. Since it consists of more structs, which are also used in other parts, every struct has its own get-function. This is also needed for recursion. Because the depth is unknown, you cannot stack for loops. The termination condition is found in the for loop. If no more child Internal Elements are found, recursion comes to an end.
 
 Here is the get_header function as an example
 
@@ -206,7 +206,7 @@ header_struct get_header(const pugi::xml_node node)
 }
 ```
 
-The value of attributes and some xml elements is extracted and put into the struct.
+The value of attributes and some XML elements are extracted and put into the struct.
 In the end, everything is put into one struct that holds the whole file content:
 
 ```cpp
@@ -233,13 +233,13 @@ file load_file(const string& path)
 and can be used in the core library to configure the servers.
 
 # <a name="7"></a> 7. Module Test
-The system tests cover the whole functionality of this program contain tests to guarantee the correct function of this module as well. The system test plan or chapter 9.3 provides more information about these tests.
+The system tests cover the whole functionality of this program contains tests to guarantee the correct function of this module as well. The system test plan or chapter 9.3 provides more information about these tests.
 
 
 # <a name="8"></a> 8. Summary
-The Parser module is a very important part of the program because it is managing the parsing process. It is also a complex module because the parsing is fullfilled in many individual steps. However, the individual steps are also a strength of this module. Every function is designed to fulfill only one task and therefore can be used again.
+The Parser module is a very important part of the program because it is managing the parsing process. It is also a complex module because the parsing is fulfilled in many individual steps. However, the individual steps are also a strength of this module. Every function is designed to fulfill only one task and therefore can be used again.
 
-Another advantage is the flexibilty of the Parser module to other problems related to parse AML files. The parser can be used without this project to parse AML Files into objects. 
+Another advantage is the flexibility of the Parser module to other problems related to parsing AML files. The parser can be used without this project to parse AML Files into objects. 
 
 # <a name="9"></a> 9. Appendix
 ## <a name="9-1"></a> 9.1 References
