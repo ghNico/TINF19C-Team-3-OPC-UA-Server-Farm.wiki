@@ -15,7 +15,7 @@
 * [9. Appendix](#9)
     * [9.1 References](#9-1)
     * [9.2 Code](#9-2)
-    * [9.3 Module Test Cases](#9-3)
+
 
 This module documentation is written by [Niklas Huber](https://github.com/Detil12340) and [Philipp Förster](https://github.com/PhilippFoerster). They also developed and implemented the module.
 
@@ -231,7 +231,7 @@ file load_file(const string& path)
 and can be used in the core library to configure the servers.
 
 # <a name="7"></a> 7. Module Test
-The system tests cover the whole functionality of this program contains tests to guarantee the correct function of this module as well. The system test plan or chapter 9.3 provides more information about these tests.
+The system tests cover the whole functionality of this program contains tests to guarantee the correct function of this module as well. This module is tested within the "Core library". So the corresponding tests can be found in [chapter 9.3 of the Core Library](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/MOD.001:-CoreLibrary#9-2) or in the [STR](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/wiki/Systemtestreport)
 
 
 # <a name="8"></a> 8. Summary
@@ -250,7 +250,4 @@ Another advantage is the flexibility of the Parser module to other problems rela
 ## <a name="9-2"></a> 9.2 Code
 The source code to this module can be found [here](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/SOURCE/MOD_001_Core_Library/SUBMOD_001_001_Parser).
 
-## <a name="9-3"></a> 9.3 System Test Cases
-
-DEMO
 
