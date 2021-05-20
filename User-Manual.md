@@ -6,7 +6,7 @@
     * [3.1 Preparations](#3.1)
     * [3.2 Installation](#3.2)
 * [4. Starting Server Farm](#4)
-* [5. Testing with Test Client](#5)
+* [5. Add Servers to the Test Client](#5)
 * [6. Shut down Server Farm](#6)
 
 
@@ -79,19 +79,24 @@ Following screenshot shows the logs of an example logfile:
 
 ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/logfile.png)
 
-## <a name="5"></a> 5. Testing with Test Client
+## <a name="5"></a> 5. Add Servers to the Test Client
 
 Following is the workflow for testing the Serverfarm with it:
 
-1. Server hinzufügen -> Adresse mit Port angeben (siehe Scrennshot) (nur als pfad hinzugefügt)
+1. Add Server to the Test Client:
+![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/Testing_1.png)
 
-2. Auf directory expanden (+ drücken) 
+2. Click on the "+" and enter the server adresse with port, like in the following picture:
+![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/Testing_2.png)
 
-3. Server in Leiste machen
+3. Expand the structure of the server and select the server file and press "ok":
+![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/Testing_3.png) 
 
-4. Auf Connector clicken um mit server zu verbinden
+4. Click on the connector to connect the server:
+![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/Testing_4.png)
 
-5. Exploerer structur wo AML Structure angezeigt wird
+5. In the red box shows the AML structure (you can expand it):
+![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/Testing_5.png)
 
 
 ## <a name="6"></a> 6. Shut down Server Farm
