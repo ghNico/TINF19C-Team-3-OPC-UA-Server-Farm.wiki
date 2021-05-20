@@ -26,14 +26,14 @@ It is written by [Niklas Huber](https://github.com/Detil12340) and [Nico Fischer
 # <a name="2"></a> 2. Introduction
 This serverfarm can be used with no further knowledge, but to make changes or to adapt the code to a different problem, you need experience in C++ and Linux. Also a deep dive into OPC UA code structure is helpfull. This topic is absolutely not beginner friendly so keep that in mind.
 
-The main purpose of the software is the simulation and testing of multiple virtual OPC UA servers which are simulated on one system. Each server can be configured via sparate profiles and will start after finishing the configuration. From an user perspective, the main use case of this software is testing clients with the simulated servers.
+The main purpose of the software is the simulation and testing of multiple virtual OPC UA servers which are simulated on one system. Each server can be configured via separate profiles and will start after finishing the configuration. From a user perspective, the main use case of this software is testing clients with the simulated servers.
 
 # <a name="3"></a> 3. Installation
-Tested and developed on a Debian Based Ubuntu Maschine.
+Tested and developed on a Debian Based Ubuntu Machine.
 
 ## <a name="3.1"></a> 3.1 Preparations
 
-The Serverfarm uses the open62541(https://github.com/open62541/open62541) stack to create OPC UA Servers. So you need to install it from from [source](https://open62541.org/doc/current/installing.html) or use the [copiled versions](https://open62541.org/releases/) of them. In both cases an **open62541.c** and **open62541.h** file is needed for using the OPC UA Server Farm. You can find both files also in oure [Git](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/SOURCE/MOD_001_Core_Library/SUBMOD_001_002_Server_Host).
+The Serverfarm uses the open62541(https://github.com/open62541/open62541) stack to create OPC UA Servers. So you need to install it from [source](https://open62541.org/doc/current/installing.html) or use the [compiled versions](https://open62541.org/releases/) of them. In both cases an **open62541.c** and **open62541.h** file is needed for using the OPC UA Server Farm. You can find both files also in oure [Git](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/SOURCE/MOD_001_Core_Library/SUBMOD_001_002_Server_Host).
 
 You also need **g++** and your **AML configuration files** (.aml file with at least one InstanceHierarchy or SystemUnitClassLib) for each server. If you need test AML files you can find them [here](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/EXECUTABLE/AML%20configuration%20files).
 
@@ -41,11 +41,11 @@ For testing the Server farm the [OPC UA Client UA-Expert](https://www.unified-au
 
 ## <a name="3.1"></a> 3.2 Installation 
 
-1. Create a new directory for the project (recommandation)
+1. Create a new directory for the project (recommendation)
 
-2. Download all files from the [this directory](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/EXECUTABLE/Installation) in the new directory
+2. Download all files from [this directory](https://github.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/tree/master/EXECUTABLE/Installation) in the new directory
 
-   Your directory should look like the this:
+   Your directory should look like this:
    ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/directory.png)
    
    And your parser directory should look like this:
@@ -69,11 +69,11 @@ For testing the Server farm the [OPC UA Client UA-Expert](https://www.unified-au
 
 ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/startServerFarm.png)
 
-   You can start multiple servers, the only limitation is your portrange, or eventually your hardware.
+   You can start multiple servers, the only limitation is your port range, or eventually your hardware.
 
 ### Comment:
 
-During initialisation a LogFile is created in the same Path, as the serverfarm will be. 
+During initialization a logfile is created in the same path, as the serverfarm will be. 
 
 Following screenshot shows the logs of an example logfile:
 
@@ -86,7 +86,7 @@ Following is the workflow for testing the Serverfarm with it:
 1. Add Server to the Test Client:
 ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/Testing_1.png)
 
-2. Click on the "+" and enter the server adresse with port, like in the following picture:
+2. Click on the "+" and enter the server adress with port, like in the following picture:
 ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/Testing_2.png)
 
 3. Expand the structure of the server and select the server file and press "ok":
@@ -98,10 +98,11 @@ Following is the workflow for testing the Serverfarm with it:
 5. In the red box shows the AML structure (you can expand it):
 ![](https://raw.githubusercontent.com/ghNico/TINF19C-Team-3-OPC-UA-Server-Farm/master/PROJECT/User%20Manual/Testing_5.png)
 
+You can set up the other servers in the Test client analog.
 
 ## <a name="6"></a> 6. Shut down Server Farm
 
-For shutting down the server farm you neet to use **ctrl + c** in the Terminal.
+For shutting down the server farm you need to use **ctrl + c** in the Terminal.
 
 Example:
 
