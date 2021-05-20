@@ -127,4 +127,25 @@ The Core Library module is the most important and powerful module of all. It ful
 
 ## <a name="9-2"></a> 9.2 System Test Cases
 
-DEMO
+### 9.3.1 <TD-001-001> File validation of valid input file
+
+| Testcase ID:   |                                                                               TC-001-001                                                                               |
+|----------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| Testcase Name: | File validation of valid input file                                                                                                                                    |
+| Req.-ID:       | LF10, LF20, LF30, LF60                                                                                                                                                 |
+| Description    | The test case verifies that errors are detected during the validation of the input file. A corresponding log file will be created containing information of the error. |
+
+Test Steps:
+
+| Step |                             Action                             | Expected result                                                                                        |
+|------|:--------------------------------------------------------------:|--------------------------------------------------------------------------------------------------------|
+| 1    | Install the OPC UA Server Farm and open the CLI.               | The OPC UA Server Farm is installed on the system and the CLI is open                                  |
+| 2    | Select a valid input file to configure the Server with.        | The validation is executed successfully and the server will start configurated.                        |
+| 3    | Then open the logs which can be found under:                   | The log file is open and contains information about the start up.                                      |
+| 4    | Find the message that the server has been configured correctly | A Log message should be found within in the first few lines containing information about the start up. |
+
+Testdata: TD-001-001
+
+| Dataset |                    TC-001-001                    | Validation | Permission Input | Permission Output |
+|---------|:------------------------------------------------:|------------|------------------|-------------------|
+| 1       | Balluff-BNI_PNT-508-105-Z015-CAEX30-20201207.aml | valid      | given            | given             |
