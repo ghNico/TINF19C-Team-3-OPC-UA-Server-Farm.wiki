@@ -76,9 +76,7 @@ The next step is also the main feature, where the module is parsing the AML conf
 # <a name="5"></a> 5. Design
 This module is designed to parse a given AML File into an object. Therefore, it is parsed with C++ structs into an object with child objects. 
 
-In order to start the parsing process the "Server Host" must trigger it. Therefore, they call the "_DEMO_" function of this parsing module.
-
-After triggering the parsing the call structure is as follows: _DEMO_
+In order to start the parsing process the "Server Host" must trigger it. Therefore, they call the `load_file` function of this parsing module. This is the only function that returns the parsed object.
 
 All these steps are functions that will be implemented in the parser.
 
